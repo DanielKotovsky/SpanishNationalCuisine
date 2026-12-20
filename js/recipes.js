@@ -61,7 +61,7 @@ const recipeData = {
                     },
                     {
                         title: "Cook the vegetables and chicken",
-                        text: "With adult supervision, heat the olive oil in a wide pan. Cook the chicken until properly cooked and lightly browned. Add the onion, pepper and garlic, then cook until softened. Add the tomatoes and paprika.",
+                        text: "Heat the olive oil in a wide pan. Cook the chicken until properly cooked and lightly browned. Add the onion, pepper and garlic, then cook until softened. Add the tomatoes and paprika.",
                         image: "Cook the chicken and vegetables"
                     },
                     {
@@ -118,7 +118,7 @@ const recipeData = {
                     },
                     {
                         title: "Приготовьте овощи и курицу",
-                        text: "Под присмотром взрослого разогрейте оливковое масло в широкой сковороде. Приготовьте курицу до полной готовности и лёгкой золотистой корочки. Добавьте лук, перец и чеснок, затем помидоры и паприку.",
+                        text: "Разогрейте оливковое масло в широкой сковороде. Приготовьте курицу до полной готовности и лёгкой золотистой корочки. Добавьте лук, перец и чеснок, затем помидоры и паприку.",
                         image: "Приготовление курицы и овощей"
                     },
                     {
@@ -174,7 +174,7 @@ const recipeData = {
                     },
                     {
                         title: "Cocina las verduras y el pollo",
-                        text: "Con la supervisión de un adulto, calienta el aceite de oliva en una sartén ancha. Cocina el pollo hasta que esté completamente hecho. Añade la cebolla, el pimiento y el ajo. Después, incorpora los tomates y el pimentón.",
+                        text: "Calienta el aceite de oliva en una sartén ancha. Cocina el pollo hasta que esté completamente hecho. Añade la cebolla, el pimiento y el ajo. Después, incorpora los tomates y el pimentón.",
                         image: "Cocinar el pollo y las verduras"
                     },
                     {
@@ -231,7 +231,7 @@ de: {
         },
         {
             title: "Gemüse und Hähnchenfleisch anbraten",
-            text: "Erhitze das Olivenöl in einer breiten Pfanne unter Aufsicht eines Erwachsenen. Brate das Hähnchenfleisch, bis es vollständig durchgegart und leicht gebräunt ist. Gib die Zwiebel, Paprika und den Knoblauch hinzu und gare alles, bis das Gemüse weich ist. Füge anschließend die Tomaten und das Paprikapulver hinzu.",
+            text: "Erhitze das Olivenöl in einer breiten Pfanne. Brate das Hähnchenfleisch, bis es vollständig durchgegart und leicht gebräunt ist. Gib die Zwiebel, Paprika und den Knoblauch hinzu und gare alles, bis das Gemüse weich ist. Füge anschließend die Tomaten und das Paprikapulver hinzu.",
             image: "Hähnchenfleisch und Gemüse zubereiten"
         },
         {
@@ -290,7 +290,7 @@ lv: {
         },
         {
             title: "Pagatavo dārzeņus un vistas gaļu",
-            text: "Pieaugušā uzraudzībā uzkarsē olīveļļu platā pannā. Gatavo vistas gaļu, līdz tā ir pilnībā izcepusies un viegli apbrūninājusies. Pievieno sīpolu, papriku un ķiploku, pēc tam gatavo, līdz dārzeņi kļūst mīksti. Pievieno tomātus un paprikas pulveri.",
+            text: "Uzkarsē olīveļļu platā pannā. Gatavo vistas gaļu, līdz tā ir pilnībā izcepusies un viegli apbrūninājusies. Pievieno sīpolu, papriku un ķiploku, pēc tam gatavo, līdz dārzeņi kļūst mīksti. Pievieno tomātus un paprikas pulveri.",
             image: "Vistas gaļas un dārzeņu gatavošana"
         },
         {
@@ -665,7 +665,7 @@ lv: {
                     },
                     {
                         title: "Cook the potatoes",
-                        text: "With adult supervision, gently cook the potatoes and onion in olive oil until soft. They should become tender rather than very crispy. Drain off the excess oil.",
+                        text: "Gently cook the potatoes and onion in olive oil until soft. They should become tender rather than very crispy. Drain off the excess oil.",
                         image: "Cook the potatoes"
                     },
                     {
@@ -715,7 +715,7 @@ lv: {
                     },
                     {
                         title: "Приготовьте картофель",
-                        text: "Под присмотром взрослого аккуратно приготовьте картофель и лук в оливковом масле до мягкости. Они должны стать нежными, а не слишком хрустящими. Слейте лишнее масло.",
+                        text: "Аккуратно приготовьте картофель и лук в оливковом масле до мягкости. Они должны стать нежными, а не слишком хрустящими. Слейте лишнее масло.",
                         image: "Приготовление картофеля"
                     },
                     {
@@ -765,7 +765,7 @@ lv: {
                     },
                     {
                         title: "Cocina las patatas",
-                        text: "Con la supervisión de un adulto, cocina suavemente las patatas y la cebolla en aceite de oliva hasta que estén blandas. Escurre el exceso de aceite.",
+                        text: "Cocina suavemente las patatas y la cebolla en aceite de oliva hasta que estén blandas. Escurre el exceso de aceite.",
                         image: "Cocinar las patatas"
                     },
                     {
@@ -817,7 +817,7 @@ de: {
         },
         {
             title: "Die Kartoffeln garen",
-            text: "Gare die Kartoffeln und Zwiebeln unter Aufsicht eines Erwachsenen vorsichtig in Olivenöl, bis sie weich sind. Sie sollen zart und nicht zu knusprig werden. Gieße das überschüssige Öl ab.",
+            text: "Gare die Kartoffeln und Zwiebeln vorsichtig in Olivenöl, bis sie weich sind. Sie sollen zart und nicht zu knusprig werden. Gieße das überschüssige Öl ab.",
             image: "Die Kartoffeln garen"
         },
         {
@@ -869,7 +869,7 @@ lv: {
         },
         {
             title: "Pagatavo kartupeļus",
-            text: "Pieaugušā uzraudzībā uzmanīgi gatavo kartupeļus un sīpolus olīveļļā, līdz tie kļūst mīksti. Tiem jābūt maigiem, nevis ļoti kraukšķīgiem. Nolej lieko eļļu.",
+            text: "Uzmanīgi gatavo kartupeļus un sīpolus olīveļļā, līdz tie kļūst mīksti. Tiem jābūt maigiem, nevis ļoti kraukšķīgiem. Nolej lieko eļļu.",
             image: "Kartupeļu gatavošana"
         },
         {
@@ -951,7 +951,7 @@ lv: {
                     },
                     {
                         title: "Fry the churros",
-                        text: "With adult supervision, carefully fry the churros in hot oil until golden and cooked through. Never leave the hot oil unattended. Drain them on kitchen paper.",
+                        text: "Carefully fry the churros in hot oil until golden and cooked through. Never leave the hot oil unattended. Drain them on kitchen paper.",
                         image: "Fry the churros"
                     },
                     {
@@ -1003,7 +1003,7 @@ lv: {
                     },
                     {
                         title: "Обжарьте чуррос",
-                        text: "Под присмотром взрослого осторожно обжарьте чуррос в горячем масле до золотистого цвета и полной готовности. Не оставляйте горячее масло без присмотра. Выложите изделия на бумажные полотенца.",
+                        text: "Осторожно обжарьте чуррос в горячем масле до золотистого цвета и полной готовности. Не оставляйте горячее масло без присмотра. Выложите изделия на бумажные полотенца.",
                         image: "Жарка чуррос"
                     },
                     {
@@ -1054,7 +1054,7 @@ lv: {
                     },
                     {
                         title: "Fríe los churros",
-                        text: "Con la supervisión de un adulto, fríe cuidadosamente los churros en aceite caliente hasta que estén dorados y completamente hechos. No dejes nunca el aceite caliente sin vigilancia. Escúrrelos sobre papel de cocina.",
+                        text: "Fríe cuidadosamente los churros en aceite caliente hasta que estén dorados y completamente hechos. No dejes nunca el aceite caliente sin vigilancia. Escúrrelos sobre papel de cocina.",
                         image: "Freír los churros"
                     },
                     {
@@ -1107,7 +1107,7 @@ de: {
         },
         {
             title: "Die Churros frittieren",
-            text: "Frittiere die Churros unter Aufsicht eines Erwachsenen vorsichtig in heißem Öl, bis sie goldbraun und vollständig durchgegart sind. Lasse heißes Öl niemals unbeaufsichtigt. Lege sie anschließend auf Küchenpapier, damit das überschüssige Öl abtropfen kann.",
+            text: "Frittiere die Churros vorsichtig in heißem Öl, bis sie goldbraun und vollständig durchgegart sind. Lasse heißes Öl niemals unbeaufsichtigt. Lege sie anschließend auf Küchenpapier, damit das überschüssige Öl abtropfen kann.",
             image: "Die Churros frittieren"
         },
         {
@@ -1160,7 +1160,7 @@ lv: {
         },
         {
             title: "Fritē čurrosus",
-            text: "Pieaugušā uzraudzībā uzmanīgi fritē čurrosus karstā eļļā, līdz tie kļūst zeltaini brūni un ir pilnībā gatavi. Nekad neatstāj karstu eļļu bez uzraudzības. Pēc tam novieto čurrosus uz virtuves papīra, lai notecētu liekā eļļa.",
+            text: "Uzmanīgi fritē čurrosus karstā eļļā, līdz tie kļūst zeltaini brūni un ir pilnībā gatavi. Nekad neatstāj karstu eļļu bez uzraudzības. Pēc tam novieto čurrosus uz virtuves papīra, lai notecētu liekā eļļa.",
             image: "Čurrosu fritēšana"
         },
         {
@@ -1202,7 +1202,7 @@ const recipeUI = {
         interestingFact: "Did you know?",
         backToDishes: "← Back to all dishes",
         homeButton: "Home",
-        safety: "Cooking safety: Follow your teacher's instructions. Ask an adult for help when using knives, hot pans or hot oil. Be especially careful around hot cooking equipment."
+        safety: "Cooking safety: Be careful around sharp or hot cooking equipment."
     },
 
     ru: {
@@ -1219,7 +1219,7 @@ const recipeUI = {
         interestingFact: "А вы знали?",
         backToDishes: "← Вернуться ко всем блюдам",
         homeButton: "Главная",
-        safety: "Безопасность на кухне: следуйте указаниям учителя. Просите взрослого о помощи при использовании ножей, горячих сковородок и масла. Будьте особенно осторожны рядом с горячим оборудованием."
+        safety: "Безопасность на кухне: будьте осторожны при работе с острыми или горячими кухонными приборами."
     },
 
     es: {
@@ -1236,7 +1236,7 @@ const recipeUI = {
         interestingFact: "¿Sabías que...?",
         backToDishes: "← Volver a todos los platos",
         homeButton: "Inicio",
-        safety: "Seguridad en la cocina: sigue las indicaciones del profesor. Pide ayuda a un adulto cuando utilices cuchillos, sartenes calientes o aceite caliente. Ten especial cuidado con los utensilios calientes."
+        safety: "Seguridad en la cocina: Ten cuidado con los utensilios de cocina afilados o calientes."
     },
 
 de: {
@@ -1253,7 +1253,7 @@ de: {
     interestingFact: "Wusstest du schon?",
     backToDishes: "← Zurück zu allen Gerichten",
     homeButton: "Startseite",
-    safety: "Sicherheit in der Küche: Befolge die Anweisungen deiner Lehrkraft. Bitte einen Erwachsenen um Hilfe, wenn du Messer, heiße Pfannen oder heißes Öl verwendest. Sei besonders vorsichtig in der Nähe heißer Küchengeräte."
+    safety: "Sicherheit beim Kochen: Seien Sie vorsichtig im Umgang mit scharfen oder heißen Kochgeräten."
 },
 
 lv: {
@@ -1270,7 +1270,7 @@ lv: {
     interestingFact: "Vai zināji?",
     backToDishes: "← Atgriezties pie visiem ēdieniem",
     homeButton: "Sākums",
-    safety: "Drošība virtuvē: ievēro skolotāja norādījumus. Lūdz pieaugušā palīdzību, ja izmanto nažus, karstas pannas vai karstu eļļu. Esi īpaši uzmanīgs karstu virtuves piederumu tuvumā."
+    safety: "Drošība virtuvē: Esiet uzmanīgi, atrodoties asu vai karstu virtuves piederumu tuvumā."
 }
 
 };
