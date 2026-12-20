@@ -1,37 +1,27 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <meta name="description" content="Discover traditional Spanish churros, their ingredients, recipe and history.">
-
     <title>Churros | Spanish National Cuisine</title>
-
     <link rel="stylesheet" href="../css/styles.css">
     <link rel="stylesheet" href="../css/recipes.css">
-
     <script src="../js/main.js" defer></script>
     <script src="../js/recipes.js" defer></script>
 </head>
-
+    
 <body>
-
     <nav class="navbar">
-
         <a href="../index.html" class="logo">
             <span class="logo-icon">☀</span>
             <span data-i18n="siteName">Spanish Cuisine</span>
         </a>
-
+        
         <div class="nav-actions">
-
             <a href="../dishes.html" class="dishes-button"
                data-i18n="dishesButton">Dishes</a>
-
             <div class="settings-container">
-
                 <button class="settings-button"
                         id="settingsButton"
                         aria-expanded="false"
@@ -39,11 +29,8 @@
                     <span aria-hidden="true">⚙</span>
                     <span data-i18n="settings">Settings</span>
                 </button>
-
                 <div class="settings-panel" id="settingsPanel" hidden>
-
                     <h3 data-i18n="settings">Settings</h3>
-
                     <div class="setting-group">
                         <label for="themeSelect" data-i18n="theme">Theme</label>
                         <select id="themeSelect">
@@ -51,7 +38,6 @@
                             <option value="dark" data-i18n="dark">Dark</option>
                         </select>
                     </div>
-
                     <div class="setting-group">
                         <label for="fontSizeSelect" data-i18n="fontSize">Font size</label>
                         <select id="fontSizeSelect">
@@ -60,29 +46,26 @@
                             <option value="large" data-i18n="large">Large</option>
                         </select>
                     </div>
-
                     <div class="setting-group">
                         <label for="languageSelect" data-i18n="language">Language</label>
                         <select id="languageSelect">
                             <option value="en">English</option>
                             <option value="ru">Русский</option>
                             <option value="es">Español</option>
+                            <option value="de">Deutsch</option>
+                            <option value="lv">Latviešu</option>
                         </select>
                     </div>
-
                 </div>
             </div>
         </div>
     </nav>
-
     <main id="recipePage" data-dish="churros"></main>
-
     <footer class="footer">
         <p data-i18n="footerText">
             Spanish National Cuisine — Learn. Cook. Have fun!
         </p>
         <p class="footer-small">© 2026 Spanish National Cuisine Project</p>
     </footer>
-
 </body>
 </html>
