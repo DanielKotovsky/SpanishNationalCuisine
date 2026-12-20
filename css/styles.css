@@ -631,8 +631,14 @@ tbody tr:hover {
     }
 
     .settings-panel {
-        right: 0;
+        position: fixed;
+        right: 12px;
+        top: var(--settings-panel-top, 72px);
+
         width: min(250px, calc(100vw - 24px));
         max-width: calc(100vw - 24px);
+
+        box-sizing: border-box;
+        z-index: 1000;
     }
 }
