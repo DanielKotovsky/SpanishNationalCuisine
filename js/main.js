@@ -1,4 +1,3 @@
-
 /* =========================================
    1. TRANSLATIONS
 ========================================= */
@@ -23,12 +22,12 @@ const translations = {
 
         welcomeLabel: "A journey through Spanish cuisine",
         heroTitle: "Spanish National Cuisine",
-        heroSubtitle: "Discover traditional Spanish dishes, learn how to prepare them and enjoy the experience together!",
+        heroSubtitle: "Discover traditional Spanish dishes, learn how to prepare them and enjoy the experience!",
         exploreButton: "Explore the dishes →",
 
         aboutLabel: "About our event",
         aboutTitle: "Cooking Spanish National Cuisine",
-        aboutDescription: "Welcome to our Spanish cooking project! During this event, we will explore the traditional cuisine of Spain by preparing several popular dishes together. From delicious paella to sweet churros, we will discover new flavours, learn cooking techniques and have fun!",
+        aboutDescription: "Welcome to our Spanish cooking project! During this event, we will explore the traditional cuisine of Spain by preparing several popular dishes together. From delicious paella to sweet churros, we will learn cooking techniques and have fun!",
 
         feature1Title: "Learn to cook",
         feature1Text: "Discover traditional Spanish recipes and cooking techniques.",
@@ -39,7 +38,7 @@ const translations = {
         feature3Title: "Cook together",
         feature3Text: "Work as a team and enjoy the results of your cooking!",
 
-        scheduleLabel: "Plan your visit",
+        scheduleLabel: "Planned:",
         scheduleTitle: "Event Schedule",
         scheduleDescription: "Here's what we have planned for the event.",
 
@@ -56,7 +55,7 @@ const translations = {
         activity3: "Cooking",
         location3: "Kitchen",
 
-        closingTitle: "Ready to discover Spanish cuisine?",
+        closingTitle: "Discover Spanish cuisine",
         closingText: "Explore our dishes and get ready to cook!",
 
         footerText: "Spanish National Cuisine — Learn. Cook. Have fun!",
@@ -64,7 +63,7 @@ const translations = {
        
         dishesEyebrow: "A taste of Spain",
         dishesTitle: "Discover Spanish Cuisine",
-        dishesDescription: "Explore our selection of traditional Spanish dishes. Choose a dish to discover its ingredients, preparation process and interesting history!",
+        dishesDescription: "Explore our selection of traditional Spanish dishes. Choose a dish to discover its ingredients, preparation process and some interesting history!",
 
         paellaDescription: "A famous Spanish rice dish traditionally prepared with saffron and various ingredients.",
         paellaTime: "About 60 minutes",
@@ -85,164 +84,322 @@ const translations = {
     },
 
 
-    ru: {
-        siteName: "Испанская кухня",
-        dishesButton: "Блюда",
-        settings: "Настройки",
 
-        theme: "Тема",
-        light: "Светлая",
-        dark: "Тёмная",
+ru: {
+    siteName: "Испанская кухня",
+    dishesButton: "Блюда",
+    settings: "Настройки",
 
-        fontSize: "Размер шрифта",
-        small: "Маленький",
-        medium: "Средний",
-        large: "Большой",
+    theme: "Тема",
+    light: "Светлая",
+    dark: "Тёмная",
 
-        language: "Язык",
+    fontSize: "Размер шрифта",
+    small: "Маленький",
+    medium: "Средний",
+    large: "Большой",
 
-        welcomeLabel: "Путешествие в мир испанской кухни",
-        heroTitle: "Национальная кухня Испании",
-        heroSubtitle: "Откройте для себя традиционные испанские блюда, научитесь их готовить и насладитесь совместным опытом!",
-        exploreButton: "Посмотреть блюда →",
+    language: "Язык",
 
-        aboutLabel: "О нашем мероприятии",
-        aboutTitle: "Готовим блюда национальной кухни Испании",
-        aboutDescription: "Добро пожаловать в наш проект по изучению испанской кухни! Во время мероприятия мы познакомимся с традиционной кухней Испании, приготовив вместе несколько популярных блюд. От вкуснейшей паэльи до сладких чуррос — нас ждут новые вкусы, кулинарные техники и хорошее настроение!",
+    welcomeLabel: "Путешествие по испанской кухне",
+    heroTitle: "Национальная кухня Испании",
+    heroSubtitle: "Откройте для себя традиционные испанские блюда, научитесь их готовить и насладитесь этим процессом!",
+    exploreButton: "Посмотреть блюда →",
 
-        feature1Title: "Учимся готовить",
-        feature1Text: "Знакомимся с традиционными испанскими рецептами и кулинарными техниками.",
+    aboutLabel: "О нашем мероприятии",
+    aboutTitle: "Приготовление блюд национальной кухни Испании",
+    aboutDescription: "Добро пожаловать в наш проект, посвящённый испанской кухне! Во время этого мероприятия мы познакомимся с традиционной кухней Испании, вместе приготовив несколько популярных блюд. От вкусной паэльи до сладких чуррос — мы освоим кулинарные техники и весело проведём время!",
 
-        feature2Title: "Изучаем культуру Испании",
-        feature2Text: "Узнаём об Испании через её еду и кулинарные традиции.",
+    feature1Title: "Научитесь готовить",
+    feature1Text: "Откройте для себя традиционные испанские рецепты и кулинарные техники.",
 
-        feature3Title: "Готовим вместе",
-        feature3Text: "Работаем в команде и наслаждаемся результатами нашей работы!",
+    feature2Title: "Познакомьтесь с испанской культурой",
+    feature2Text: "Узнайте больше об Испании через её блюда и кулинарные традиции.",
 
-        scheduleLabel: "План мероприятия",
-        scheduleTitle: "Расписание мероприятия",
-        scheduleDescription: "Вот что запланировано на нашем мероприятии.",
+    feature3Title: "Готовьте вместе",
+    feature3Text: "Работайте в команде и наслаждайтесь результатами совместной готовки!",
 
-        time: "Время",
-        activity: "Занятие",
-        location: "Место",
+    scheduleLabel: "План:",
+    scheduleTitle: "Программа мероприятия",
+    scheduleDescription: "Вот что мы запланировали на наше мероприятие.",
 
-        activity1: "Сбор участников",
-        location1: "Кабинет 314",
+    time: "Время",
+    activity: "Мероприятие",
+    location: "Место",
 
-        activity2: "Подготовка к приготовлению",
-        location2: "Кухня",
+    activity1: "Сбор участников",
+    location1: "Кабинет 314",
 
-        activity3: "Приготовление блюд",
-        location3: "Кухня",
+    activity2: "Подготовка к приготовлению",
+    location2: "Кухня",
 
-        closingTitle: "Готовы открыть для себя испанскую кухню?",
-        closingText: "Изучите наши блюда и приготовьтесь к готовке!",
+    activity3: "Приготовление блюд",
+    location3: "Кухня",
 
-        footerText: "Испанская национальная кухня — Учимся. Готовим. Веселимся!",
+    closingTitle: "Откройте для себя испанскую кухню",
+    closingText: "Познакомьтесь с нашими блюдами и приготовьтесь к готовке!",
 
-       
-        dishesEyebrow: "Вкус Испании",
-        dishesTitle: "Откройте для себя испанскую кухню",
-        dishesDescription: "Познакомьтесь с нашей подборкой традиционных испанских блюд. Выберите блюдо, чтобы узнать о его ингредиентах, приготовлении и интересной истории!",
+    footerText: "Национальная кухня Испании — Учись. Готовь. Наслаждайся!",
 
-        paellaDescription: "Знаменитое испанское блюдо из риса, которое традиционно готовят с шафраном и различными ингредиентами.",
-        paellaTime: "Примерно 60 минут",
+    dishesEyebrow: "Вкус Испании",
+    dishesTitle: "Откройте для себя испанскую кухню",
+    dishesDescription: "Познакомьтесь с нашей подборкой традиционных испанских блюд. Выберите блюдо, чтобы узнать о его ингредиентах, способе приготовления и интересных исторических фактах!",
 
-        gazpachoDescription: "Освежающий холодный суп, приготовленный преимущественно из помидоров и свежих овощей.",
-        gazpachoTime: "Примерно 20 минут",
+    paellaDescription: "Знаменитое испанское блюдо из риса, традиционно приготовленное с шафраном и различными ингредиентами.",
+    paellaTime: "Около 60 минут",
 
-        tortillaDescription: "Традиционный испанский омлет, приготовленный из картофеля и яиц.",
-        tortillaTime: "Примерно 45 минут",
+    gazpachoDescription: "Освежающий холодный суп, приготовленный преимущественно из помидоров и свежих овощей.",
+    gazpachoTime: "Около 20 минут",
 
-        churrosDescription: "Хрустящие жареные изделия из теста, которые часто подают с густым шоколадом.",
-        churrosTime: "Примерно 35 минут",
+    tortillaDescription: "Традиционный испанский омлет, приготовленный из картофеля и яиц.",
+    tortillaTime: "Около 45 минут",
 
-        viewRecipe: "Посмотреть рецепт",
+    churrosDescription: "Хрустящие жареные изделия из теста, которые часто подают с чашкой густого шоколада.",
+    churrosTime: "Около 35 минут",
 
-        dishesNoteTitle: "Каждый найдёт что-то для себя!",
-        dishesNoteText: "От традиционных сытных блюд до сладких десертов — наша подборка позволит немного познакомиться с Испанией."
-    },
+    viewRecipe: "Посмотреть рецепт",
+
+    dishesNoteTitle: "Каждый найдёт что-то для себя!",
+    dishesNoteText: "От сытных традиционных блюд до сладких десертов — наша подборка позволит вам почувствовать вкус Испании."
+},
 
 
-    es: {
-        siteName: "Cocina Española",
-        dishesButton: "Platos",
-        settings: "Configuración",
 
-        theme: "Tema",
-        light: "Claro",
-        dark: "Oscuro",
+es: {
+    siteName: "Cocina española",
+    dishesButton: "Platos",
+    settings: "Ajustes",
 
-        fontSize: "Tamaño de letra",
-        small: "Pequeño",
-        medium: "Mediano",
-        large: "Grande",
+    theme: "Tema",
+    light: "Claro",
+    dark: "Oscuro",
 
-        language: "Idioma",
+    fontSize: "Tamaño de letra",
+    small: "Pequeño",
+    medium: "Mediano",
+    large: "Grande",
 
-        welcomeLabel: "Un viaje por la cocina española",
-        heroTitle: "Cocina Nacional Española",
-        heroSubtitle: "Descubre los platos tradicionales españoles, aprende a prepararlos y disfruta de la experiencia con los demás.",
-        exploreButton: "Descubrir los platos →",
+    language: "Idioma",
 
-        aboutLabel: "Sobre nuestro evento",
-        aboutTitle: "Cocinando platos tradicionales españoles",
-        aboutDescription: "¡Bienvenidos a nuestro proyecto de cocina española! Durante este evento, descubriremos la gastronomía tradicional de España preparando juntos varios platos populares. Desde una deliciosa paella hasta unos dulces churros, descubriremos nuevos sabores, aprenderemos técnicas culinarias y nos divertiremos.",
+    welcomeLabel: "Un viaje por la gastronomía española",
+    heroTitle: "Cocina Nacional Española",
+    heroSubtitle: "¡Descubre los platos tradicionales españoles, aprende a prepararlos y disfruta de la experiencia!",
+    exploreButton: "Explorar los platos →",
 
-        feature1Title: "Aprender a cocinar",
-        feature1Text: "Descubre recetas tradicionales españolas y técnicas de cocina.",
+    aboutLabel: "Sobre nuestro evento",
+    aboutTitle: "Cocinando platos de la gastronomía española",
+    aboutDescription: "¡Bienvenidos a nuestro proyecto de cocina española! Durante este evento, exploraremos la gastronomía tradicional de España preparando juntos varios platos populares. Desde una deliciosa paella hasta unos dulces churros, aprenderemos técnicas culinarias y nos divertiremos.",
 
-        feature2Title: "Explorar la cultura española",
-        feature2Text: "Conoce España a través de su gastronomía y sus tradiciones culinarias.",
+    feature1Title: "Aprende a cocinar",
+    feature1Text: "Descubre recetas tradicionales españolas y técnicas culinarias.",
 
-        feature3Title: "Cocinar juntos",
-        feature3Text: "Trabaja en equipo y disfruta de los resultados de nuestra cocina.",
+    feature2Title: "Explora la cultura española",
+    feature2Text: "Conoce España a través de su gastronomía y sus tradiciones culinarias.",
 
-        scheduleLabel: "Planifica tu visita",
-        scheduleTitle: "Programa del evento",
-        scheduleDescription: "Esto es lo que hemos preparado para el evento.",
+    feature3Title: "Cocinemos juntos",
+    feature3Text: "¡Trabaja en equipo y disfruta de los resultados de vuestra cocina!",
 
-        time: "Hora",
-        activity: "Actividad",
-        location: "Lugar",
+    scheduleLabel: "Planificado:",
+    scheduleTitle: "Programa del evento",
+    scheduleDescription: "Esto es lo que hemos planeado para el evento.",
 
-        activity1: "Encuentro",
-        location1: "Aula 314",
+    time: "Hora",
+    activity: "Actividad",
+    location: "Lugar",
 
-        activity2: "Preparación para cocinar",
-        location2: "Cocina",
+    activity1: "Reunión",
+    location1: "Aula 314",
 
-        activity3: "Cocinar",
-        location3: "Cocina",
+    activity2: "Preparación para cocinar",
+    location2: "Cocina",
 
-        closingTitle: "¿Listo para descubrir la cocina española?",
-        closingText: "¡Explora nuestros platos y prepárate para cocinar!",
+    activity3: "Cocinar",
+    location3: "Cocina",
 
-        footerText: "Cocina Nacional Española — Aprende. Cocina. ¡Diviértete!",
+    closingTitle: "Descubre la gastronomía española",
+    closingText: "¡Explora nuestros platos y prepárate para cocinar!",
 
-       
-        dishesEyebrow: "El sabor de España",
-        dishesTitle: "Descubre la cocina española",
-        dishesDescription: "Explora nuestra selección de platos tradicionales españoles. Elige un plato para descubrir sus ingredientes, preparación e interesante historia.",
+    footerText: "Cocina Nacional Española — Aprende. Cocina. ¡Diviértete!",
 
-        paellaDescription: "Un famoso plato español de arroz que tradicionalmente se prepara con azafrán y diversos ingredientes.",
-        paellaTime: "Aproximadamente 60 minutos",
+    dishesEyebrow: "Un sabor de España",
+    dishesTitle: "Descubre la cocina española",
+    dishesDescription: "Explora nuestra selección de platos tradicionales españoles. ¡Elige un plato para descubrir sus ingredientes, su preparación y algunos datos históricos interesantes!",
 
-        gazpachoDescription: "Una refrescante sopa fría preparada principalmente con tomates y verduras frescas.",
-        gazpachoTime: "Aproximadamente 20 minutos",
+    paellaDescription: "Un famoso plato español de arroz que tradicionalmente se prepara con azafrán y diversos ingredientes.",
+    paellaTime: "Unos 60 minutos",
 
-        tortillaDescription: "Una tortilla española tradicional preparada con patatas y huevos.",
-        tortillaTime: "Aproximadamente 45 minutos",
+    gazpachoDescription: "Una refrescante sopa fría elaborada principalmente con tomates y verduras frescas.",
+    gazpachoTime: "Unos 20 minutos",
 
-        churrosDescription: "Dulces de masa frita y crujiente que suelen servirse con chocolate espeso.",
-        churrosTime: "Aproximadamente 35 minutos",
+    tortillaDescription: "Una tortilla española tradicional preparada con patatas y huevos.",
+    tortillaTime: "Unos 45 minutos",
 
-        viewRecipe: "Ver receta",
+    churrosDescription: "Dulces de masa frita y crujiente que suelen servirse con una taza de chocolate espeso.",
+    churrosTime: "Unos 35 minutos",
 
-        dishesNoteTitle: "¡Hay algo para todos!",
-        dishesNoteText: "Desde platos tradicionales hasta postres dulces, nuestra selección ofrece un pequeño sabor de España."
-    }
+    viewRecipe: "Ver receta",
+
+    dishesNoteTitle: "¡Hay algo para todos!",
+    dishesNoteText: "Desde sabrosos platos tradicionales hasta dulces postres, nuestra selección ofrece un pequeño sabor de España."
+},
+
+   
+de: {
+    siteName: "Spanische Küche",
+    dishesButton: "Gerichte",
+    settings: "Einstellungen",
+
+    theme: "Design",
+    light: "Hell",
+    dark: "Dunkel",
+
+    fontSize: "Schriftgröße",
+    small: "Klein",
+    medium: "Mittel",
+    large: "Groß",
+
+    language: "Sprache",
+
+    welcomeLabel: "Eine Reise durch die spanische Küche",
+    heroTitle: "Spanische Nationalküche",
+    heroSubtitle: "Entdecke traditionelle spanische Gerichte, lerne, wie man sie zubereitet, und genieße das Erlebnis!",
+    exploreButton: "Gerichte entdecken →",
+
+    aboutLabel: "Über unsere Veranstaltung",
+    aboutTitle: "Kochen der spanischen Nationalküche",
+    aboutDescription: "Willkommen bei unserem spanischen Kochprojekt! Bei dieser Veranstaltung entdecken wir gemeinsam die traditionelle Küche Spaniens und bereiten einige beliebte Gerichte zu. Von köstlicher Paella bis hin zu süßen Churros lernen wir verschiedene Kochtechniken kennen und haben Spaß dabei!",
+
+    feature1Title: "Kochen lernen",
+    feature1Text: "Entdecke traditionelle spanische Rezepte und Kochtechniken.",
+
+    feature2Title: "Die spanische Kultur entdecken",
+    feature2Text: "Lerne Spanien durch seine Gerichte und kulinarischen Traditionen kennen.",
+
+    feature3Title: "Gemeinsam kochen",
+    feature3Text: "Arbeite im Team und genieße die Ergebnisse eurer gemeinsamen Arbeit!",
+
+    scheduleLabel: "Geplant:",
+    scheduleTitle: "Veranstaltungsprogramm",
+    scheduleDescription: "Das haben wir für unsere Veranstaltung geplant.",
+
+    time: "Uhrzeit",
+    activity: "Aktivität",
+    location: "Ort",
+
+    activity1: "Zusammenkunft",
+    location1: "Raum 314",
+
+    activity2: "Vorbereitung auf das Kochen",
+    location2: "Küche",
+
+    activity3: "Kochen",
+    location3: "Küche",
+
+    closingTitle: "Entdecke die spanische Küche",
+    closingText: "Entdecke unsere Gerichte und mach dich bereit zum Kochen!",
+
+    footerText: "Spanische Nationalküche — Lernen. Kochen. Spaß haben!",
+
+    dishesEyebrow: "Ein Geschmack Spaniens",
+    dishesTitle: "Entdecke die spanische Küche",
+    dishesDescription: "Entdecke unsere Auswahl an traditionellen spanischen Gerichten. Wähle ein Gericht aus, um mehr über seine Zutaten, Zubereitung und interessante historische Fakten zu erfahren!",
+
+    paellaDescription: "Ein berühmtes spanisches Reisgericht, das traditionell mit Safran und verschiedenen Zutaten zubereitet wird.",
+    paellaTime: "Etwa 60 Minuten",
+
+    gazpachoDescription: "Eine erfrischende kalte Suppe, die hauptsächlich aus Tomaten und frischem Gemüse besteht.",
+    gazpachoTime: "Etwa 20 Minuten",
+
+    tortillaDescription: "Ein traditionelles spanisches Omelett aus Kartoffeln und Eiern.",
+    tortillaTime: "Etwa 45 Minuten",
+
+    churrosDescription: "Knuspriges frittiertes Gebäck, das oft mit einer Tasse dickflüssiger Schokolade serviert wird.",
+    churrosTime: "Etwa 35 Minuten",
+
+    viewRecipe: "Rezept ansehen",
+
+    dishesNoteTitle: "Für jeden Geschmack ist etwas dabei!",
+    dishesNoteText: "Von herzhaften traditionellen Gerichten bis hin zu süßen Desserts bietet unsere Auswahl einen kleinen Einblick in die spanische Küche."
+},
+
+   
+lv: {
+    siteName: "Spāņu virtuve",
+    dishesButton: "Ēdieni",
+    settings: "Iestatījumi",
+
+    theme: "Tēma",
+    light: "Gaišs",
+    dark: "Tumšs",
+
+    fontSize: "Fonta lielums",
+    small: "Mazs",
+    medium: "Vidējs",
+    large: "Liels",
+
+    language: "Valoda",
+
+    welcomeLabel: "Ceļojums pa spāņu virtuvi",
+    heroTitle: "Spānijas nacionālā virtuve",
+    heroSubtitle: "Atklāj tradicionālos spāņu ēdienus, mācies tos pagatavot un izbaudi šo pieredzi!",
+    exploreButton: "Apskatīt ēdienus →",
+
+    aboutLabel: "Par mūsu pasākumu",
+    aboutTitle: "Spānijas nacionālās virtuves ēdienu gatavošana",
+    aboutDescription: "Laipni lūdzam mūsu spāņu virtuves projektā! Šī pasākuma laikā mēs iepazīsim Spānijas tradicionālo virtuvi, kopīgi pagatavojot vairākus populārus ēdienus. No gardas paeljas līdz saldajiem čurrosiem — mēs apgūsim gatavošanas paņēmienus un jautri pavadīsim laiku!",
+
+    feature1Title: "Mācies gatavot",
+    feature1Text: "Atklāj tradicionālās spāņu receptes un gatavošanas paņēmienus.",
+
+    feature2Title: "Iepazīsti spāņu kultūru",
+    feature2Text: "Iepazīsti Spāniju caur tās ēdieniem un kulinārajām tradīcijām.",
+
+    feature3Title: "Gatavojiet kopā",
+    feature3Text: "Strādājiet komandā un izbaudiet kopīgā darba rezultātus!",
+
+    scheduleLabel: "Plānotais:",
+    scheduleTitle: "Pasākuma programma",
+    scheduleDescription: "Lūk, ko esam ieplānojuši mūsu pasākumam.",
+
+    time: "Laiks",
+    activity: "Aktivitāte",
+    location: "Vieta",
+
+    activity1: "Pulcēšanās",
+    location1: "314. kabinets",
+
+    activity2: "Gatavošanās ēdienu pagatavošanai",
+    location2: "Virtuve",
+
+    activity3: "Ēdienu gatavošana",
+    location3: "Virtuve",
+
+    closingTitle: "Atklāj spāņu virtuvi",
+    closingText: "Iepazīsti mūsu ēdienus un gatavojies gatavošanai!",
+
+    footerText: "Spānijas nacionālā virtuve — Mācies. Gatavo. Izbaudi!",
+
+    dishesEyebrow: "Spānijas garša",
+    dishesTitle: "Atklāj spāņu virtuvi",
+    dishesDescription: "Iepazīsti mūsu tradicionālo spāņu ēdienu izlasi. Izvēlies ēdienu, lai uzzinātu par tā sastāvdaļām, pagatavošanas procesu un interesantiem vēstures faktiem!",
+
+    paellaDescription: "Slavens spāņu rīsu ēdiens, ko tradicionāli gatavo ar safrānu un dažādām sastāvdaļām.",
+    paellaTime: "Apmēram 60 minūtes",
+
+    gazpachoDescription: "Atsvaidzinoša aukstā zupa, ko galvenokārt gatavo no tomātiem un svaigiem dārzeņiem.",
+    gazpachoTime: "Apmēram 20 minūtes",
+
+    tortillaDescription: "Tradicionāla spāņu omlete, ko gatavo no kartupeļiem un olām.",
+    tortillaTime: "Apmēram 45 minūtes",
+
+    churrosDescription: "Kraukšķīgi fritētas mīklas gardumi, kurus bieži pasniedz ar biezu karsto šokolādi.",
+    churrosTime: "Apmēram 35 minūtes",
+
+    viewRecipe: "Skatīt recepti",
+
+    dishesNoteTitle: "Katram kaut kas piemērots!",
+    dishesNoteText: "No sātīgiem tradicionāliem ēdieniem līdz saldiem desertiem — mūsu izlase ļaus izbaudīt nelielu Spānijas garšu."
+},
 
 };
 
@@ -285,116 +442,72 @@ document.addEventListener("click", (event) => {
         !settingsPanel.contains(event.target) &&
         !settingsButton.contains(event.target)
     ) {
-
         settingsPanel.hidden = true;
-
         settingsButton.setAttribute(
             "aria-expanded",
             "false"
         );
-
     }
-
 });
-
 
 // Close menu with Escape
-
 document.addEventListener("keydown", (event) => {
-
     if (event.key === "Escape") {
-
         settingsPanel.hidden = true;
-
         settingsButton.setAttribute(
             "aria-expanded",
             "false"
         );
-
     }
-
 });
-
 
 /* =========================================
    4. THEME
 ========================================= */
 
 function applyTheme(theme) {
-
     document.documentElement.dataset.theme = theme;
-
     themeSelect.value = theme;
-
     localStorage.setItem("theme", theme);
-
 }
 
-
 themeSelect.addEventListener("change", () => {
-
     applyTheme(themeSelect.value);
-
 });
-
 
 /* =========================================
    5. FONT SIZE
 ========================================= */
-
 function applyFontSize(size) {
-
     document.documentElement.dataset.fontSize = size;
-
     fontSizeSelect.value = size;
-
     localStorage.setItem("fontSize", size);
-
 }
 
-
 fontSizeSelect.addEventListener("change", () => {
-
     applyFontSize(fontSizeSelect.value);
-
 });
-
 
 /* =========================================
    6. LANGUAGE
 ========================================= */
 
 function applyLanguage(language) {
-
     const dictionary = translations[language];
-
     if (!dictionary) return;
-
     document.documentElement.lang = language;
-
     document.querySelectorAll("[data-i18n]").forEach(element => {
-
         const key = element.dataset.i18n;
-
         if (dictionary[key] !== undefined) {
-
             element.textContent = dictionary[key];
-
         }
-
     });
-
     languageSelect.value = language;
-
     localStorage.setItem("language", language);
-
 }
 
-
 languageSelect.addEventListener("change", () => {
-
     applyLanguage(languageSelect.value);
-
 });
 
 
@@ -403,14 +516,10 @@ languageSelect.addEventListener("change", () => {
 ========================================= */
 
 const savedTheme = localStorage.getItem("theme") || "light";
-
 const savedFontSize = localStorage.getItem("fontSize") || "medium";
-
 const savedLanguage = localStorage.getItem("language") || "en";
 
 
 applyTheme(savedTheme);
-
 applyFontSize(savedFontSize);
-
 applyLanguage(savedLanguage);
