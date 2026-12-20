@@ -178,6 +178,7 @@ select {
 }
 
 
+
 /* Settings dropdown */
 
 .settings-panel {
@@ -186,7 +187,10 @@ select {
     right: 0;
     top: calc(100% + 12px);
 
+    /* Keep the panel inside the viewport */
     width: 250px;
+    max-width: calc(100vw - 24px);
+    box-sizing: border-box;
 
     padding: 20px;
 
@@ -196,8 +200,9 @@ select {
     border-radius: 12px;
 
     box-shadow: var(--card-shadow);
-}
 
+    z-index: 1000;
+}
 
 .settings-panel[hidden] {
     display: none;
@@ -579,7 +584,7 @@ tbody tr:hover {
 }
 
 
-@media (max-width: 550px) {
+@media (max-width: 600px) {
 
     .navbar {
         padding: 12px 4%;
@@ -626,7 +631,8 @@ tbody tr:hover {
     }
 
     .settings-panel {
-        width: min(250px, 85vw);
+        right: 0;
+        width: min(250px, calc(100vw - 24px));
+        max-width: calc(100vw - 24px);
     }
-
 }
