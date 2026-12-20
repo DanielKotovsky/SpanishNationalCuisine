@@ -1,38 +1,245 @@
+
 <!DOCTYPE html>
-<html>
-    <head>
-        <link rel="stylesheet" href="styles.css">
-    </head>
-    <body>
-        <header>
-            <h1>Spanish National Dish Cooking</h1>
-            <p>Learn. Cook. Have fun!</p>
-            <img src="https://www.tastingtable.com/img/gallery/17-foods-and-drinks-you-need-to-try-in-andalusia-spain/l-intro-1683911389.jpg" height="250" width="450">
-        </header>
-        <div>
-            <h2>Event Schedule</h2>
-            <table border="5">
-                <tr>
-                    <th>Time</th>
-                    <th>Activity</th>
-                    <th>Location</th>
-                </tr>
-                <tr>
-                    <td>12:30</td>
-                    <td>Gathering</td>
-                    <td>Room 314</td>
-                </tr>
-                <tr>
-                    <td>12:40</td>
-                    <td>Preparation for cooking</td>
-                    <td>Kitchen</td>
-                </tr>
-                <tr>
-                    <td>13:00</td>
-                    <td>Cooking</td>
-                    <td>Kitchen</td>
-                </tr>
-            </table>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+          content="Discover Spanish national cuisine and join our cooking project!">
+    <title>Spanish National Cuisine</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">☀</span>
+            <span data-i18n="siteName">Spanish Cuisine</span>
+        </a>
+        <div class="nav-actions">
+            <a href="dishes.html"
+               class="dishes-button"
+               data-i18n="dishesButton">
+                Dishes
+            </a>
+            <div class="settings-container">
+                <button class="settings-button"
+                        id="settingsButton"
+                        aria-expanded="false"
+                        aria-controls="settingsPanel">
+
+                    <span aria-hidden="true">⚙</span>
+                    <span data-i18n="settings">Settings</span>
+                </button>
+                <div class="settings-panel" id="settingsPanel" hidden>
+                    <h3 data-i18n="settings">Settings</h3>
+                    <!-- Theme -->
+                    <div class="setting-group">
+                        <label for="themeSelect"
+                               data-i18n="theme">
+                            Theme
+                        </label>
+                        <select id="themeSelect">
+                            <option value="light" data-i18n="light">
+                                Light
+                            </option>
+                            <option value="dark" data-i18n="dark">
+                                Dark
+                            </option>
+                        </select>
+                    </div>
+                    <!-- Font size -->
+                    <div class="setting-group">
+                        <label for="fontSizeSelect"
+                               data-i18n="fontSize">
+                            Font size
+                        </label>
+                        <select id="fontSizeSelect">
+                            <option value="small" data-i18n="small">
+                                Small
+                            </option>
+                            <option value="medium" selected data-i18n="medium">
+                                Medium
+                            </option>
+                            <option value="large" data-i18n="large">
+                                Large
+                            </option>
+                        </select>
+                    </div>
+                    <!-- Language -->
+                    <div class="setting-group">
+                        <label for="languageSelect"
+                               data-i18n="language">
+                            Language
+                        </label>
+                        <select id="languageSelect">
+                            <option value="en">English</option>
+                            <option value="ru">Русский</option>
+                            <option value="es">Español</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
         </div>
-    </body>
+    </nav>
+    <main>
+        <!-- Welcome section -->
+        <section class="hero">
+            <div class="hero-content">
+                <span class="eyebrow" data-i18n="welcomeLabel">
+                    A journey through Spanish cuisine
+                </span>
+                <h1 data-i18n="heroTitle">
+                    Spanish National Cuisine
+                </h1>
+                <p class="hero-subtitle" data-i18n="heroSubtitle">
+                    Discover traditional Spanish dishes,
+                    learn how to prepare them and enjoy
+                    the experience together!
+                </p>
+                <a href="dishes.html"
+                   class="primary-button"
+                   data-i18n="exploreButton">
+                    Explore the dishes →
+                </a>
+            </div>
+            <div class="hero-image">
+                <img
+                    src="https://www.tastingtable.com/img/gallery/17-foods-and-drinks-you-need-to-try-in-andalusia-spain/l-intro-1683911389.jpg"
+                    alt="Traditional Spanish food">
+            </div>
+        </section>
+        <!-- About the project -->
+        <section class="about-section">
+            <div class="section-heading">
+                <span class="eyebrow" data-i18n="aboutLabel">
+                    About our event
+                </span>
+                <h2 data-i18n="aboutTitle">
+                    Cooking Spanish National Cuisine
+                </h2>
+            </div>
+            <p class="about-text" data-i18n="aboutDescription">
+                Welcome to our Spanish cooking project!
+                During this event, we will explore the
+                traditional cuisine of Spain by preparing
+                several popular dishes together.
+
+                From delicious paella to sweet churros,
+                we will discover new flavours, learn
+                cooking techniques and have fun!
+            </p>
+            <div class="feature-grid">
+                <article class="feature-card">
+                    <span class="feature-icon">🍳</span>
+                    <h3 data-i18n="feature1Title">
+                        Learn to cook
+                    </h3>
+                    <p data-i18n="feature1Text">
+                        Discover traditional Spanish
+                        recipes and cooking techniques.
+                    </p>
+                </article>
+                <article class="feature-card">
+                    <span class="feature-icon">🌍</span>
+                    <h3 data-i18n="feature2Title">
+                        Explore Spanish culture
+                    </h3>
+                    <p data-i18n="feature2Text">
+                        Learn about Spain through its
+                        food and culinary traditions.
+                    </p>
+                </article>
+                <article class="feature-card">
+                    <span class="feature-icon">👨‍🍳</span>
+                    <h3 data-i18n="feature3Title">
+                        Cook together
+                    </h3>
+                    <p data-i18n="feature3Text">
+                        Work as a team and enjoy
+                        the results of your cooking!
+                    </p>
+                </article>
+            </div>
+        </section>
+        <!-- Event schedule -->
+        <section class="schedule-section">
+            <div class="section-heading">
+                <span class="eyebrow" data-i18n="scheduleLabel">
+                    Plan your visit
+                </span>
+                <h2 data-i18n="scheduleTitle">
+                    Event Schedule
+                </h2>
+                <p data-i18n="scheduleDescription">
+                    Here's what we have planned for the event.
+                </p>
+            </div>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th data-i18n="time">Time</th>
+                            <th data-i18n="activity">Activity</th>
+                            <th data-i18n="location">Location</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>12:30</td>
+                            <td data-i18n="activity1">
+                                Gathering
+                            </td>
+                            <td data-i18n="location1">
+                                Room 314
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>12:40</td>
+                            <td data-i18n="activity2">
+                                Preparation for cooking
+                            </td>
+                            <td data-i18n="location2">
+                                Kitchen
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>13:00</td>
+                            <td data-i18n="activity3">
+                                Cooking
+                            </td>
+                            <td data-i18n="location3">
+                                Kitchen
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        <!-- Closing section -->
+        <section class="closing-section">
+            <h2 data-i18n="closingTitle">
+                Ready to discover Spanish cuisine?
+            </h2>
+            <p data-i18n="closingText">
+                Explore our dishes and get ready to cook!
+            </p>
+            <a href="dishes.html"
+               class="primary-button"
+               data-i18n="exploreButton">
+                Explore the dishes →
+            </a>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="footer">
+        <p data-i18n="footerText">
+            Spanish National Cuisine — Learn. Cook. Have fun!
+        </p>
+        <p class="footer-small">
+            © 2026 Spanish National Cuisine Project
+        </p>
+    </footer>
+</body>
 </html>
