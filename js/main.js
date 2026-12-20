@@ -421,16 +421,19 @@ const languageSelect = document.getElementById("languageSelect");
 ========================================= */
 
 settingsButton.addEventListener("click", () => {
-
     const isOpen = !settingsPanel.hidden;
-
+    if (!isOpen) {
+        const buttonRect = settingsButton.getBoundingClientRect();
+        settingsPanel.style.setProperty(
+            "--settings-panel-top",
+            `${buttonRect.bottom + 12}px`
+        );
+    }
     settingsPanel.hidden = isOpen;
-
     settingsButton.setAttribute(
         "aria-expanded",
         String(!isOpen)
     );
-
 });
 
 
