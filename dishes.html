@@ -1,0 +1,502 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Explore four traditional Spanish dishes and discover their recipes.">
+
+    <title>Our Dishes | Spanish National Cuisine</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/dishes.css">
+
+    <script src="js/main.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">
+
+            <span class="logo-icon">☀</span>
+
+            <span data-i18n="siteName">
+                Spanish Cuisine
+            </span>
+
+        </a>
+
+
+        <div class="nav-actions">
+
+            <a href="dishes.html"
+               class="dishes-button active"
+               aria-current="page"
+               data-i18n="dishesButton">
+
+                Dishes
+
+            </a>
+
+
+            <div class="settings-container">
+
+                <button class="settings-button"
+                        id="settingsButton"
+                        aria-expanded="false"
+                        aria-controls="settingsPanel">
+
+                    <span aria-hidden="true">⚙</span>
+
+                    <span data-i18n="settings">
+                        Settings
+                    </span>
+
+                </button>
+
+
+                <div class="settings-panel"
+                     id="settingsPanel"
+                     hidden>
+
+                    <h3 data-i18n="settings">
+                        Settings
+                    </h3>
+
+
+                    <!-- Theme -->
+                    <div class="setting-group">
+
+                        <label for="themeSelect"
+                               data-i18n="theme">
+
+                            Theme
+
+                        </label>
+
+                        <select id="themeSelect">
+
+                            <option value="light" data-i18n="light">
+                                Light
+                            </option>
+
+                            <option value="dark" data-i18n="dark">
+                                Dark
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- Font size -->
+                    <div class="setting-group">
+
+                        <label for="fontSizeSelect"
+                               data-i18n="fontSize">
+
+                            Font size
+
+                        </label>
+
+                        <select id="fontSizeSelect">
+
+                            <option value="small" data-i18n="small">
+                                Small
+                            </option>
+
+                            <option value="medium" selected data-i18n="medium">
+                                Medium
+                            </option>
+
+                            <option value="large" data-i18n="large">
+                                Large
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- Language -->
+                    <div class="setting-group">
+
+                        <label for="languageSelect"
+                               data-i18n="language">
+
+                            Language
+
+                        </label>
+
+                        <select id="languageSelect">
+
+                            <option value="en">English</option>
+                            <option value="ru">Русский</option>
+                            <option value="es">Español</option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <main class="dishes-main">
+
+        <!-- Page introduction -->
+        <section class="dishes-intro">
+
+            <span class="eyebrow"
+                  data-i18n="dishesEyebrow">
+
+                A taste of Spain
+
+            </span>
+
+
+            <h1 data-i18n="dishesTitle">
+
+                Discover Spanish Cuisine
+
+            </h1>
+
+
+            <p data-i18n="dishesDescription">
+
+                Explore our selection of traditional Spanish dishes.
+                Choose a dish to discover its ingredients, preparation
+                process and interesting history!
+
+            </p>
+
+        </section>
+
+
+        <!-- Dish cards -->
+        <section class="dishes-grid">
+
+
+            <!-- Paella -->
+            <a href="dishes/paella.html"
+               class="dish-card">
+
+                <div class="dish-image">
+
+                    <img
+                        src="assets/images/paella.jpg"
+                        alt="Traditional Spanish paella">
+
+                    <span class="dish-number">
+                        01
+                    </span>
+
+                </div>
+
+
+                <div class="dish-content">
+
+                    <div class="dish-title-row">
+
+                        <h2>Paella</h2>
+
+                        <span class="dish-arrow" aria-hidden="true">
+                            →
+                        </span>
+
+                    </div>
+
+
+                    <p data-i18n="paellaDescription">
+
+                        A famous Spanish rice dish traditionally
+                        prepared with saffron and various ingredients.
+
+                    </p>
+
+
+                    <div class="dish-meta">
+
+                        <span class="time-icon" aria-hidden="true">
+                            ◷
+                        </span>
+
+                        <span data-i18n="paellaTime">
+                            About 60 minutes
+                        </span>
+
+                    </div>
+
+
+                    <span class="dish-link"
+                          data-i18n="viewRecipe">
+
+                        View recipe
+
+                    </span>
+
+                </div>
+
+            </a>
+
+
+
+            <!-- Gazpacho -->
+            <a href="dishes/gazpacho.html"
+               class="dish-card">
+
+                <div class="dish-image">
+
+                    <img
+                        src="assets/images/gazpacho.jpg"
+                        alt="Traditional Spanish gazpacho soup">
+
+                    <span class="dish-number">
+                        02
+                    </span>
+
+                </div>
+
+
+                <div class="dish-content">
+
+                    <div class="dish-title-row">
+
+                        <h2>Gazpacho</h2>
+
+                        <span class="dish-arrow" aria-hidden="true">
+                            →
+                        </span>
+
+                    </div>
+
+
+                    <p data-i18n="gazpachoDescription">
+
+                        A refreshing cold soup made primarily
+                        from tomatoes and fresh vegetables.
+
+                    </p>
+
+
+                    <div class="dish-meta">
+
+                        <span class="time-icon" aria-hidden="true">
+                            ◷
+                        </span>
+
+                        <span data-i18n="gazpachoTime">
+                            About 20 minutes
+                        </span>
+
+                    </div>
+
+
+                    <span class="dish-link"
+                          data-i18n="viewRecipe">
+
+                        View recipe
+
+                    </span>
+
+                </div>
+
+            </a>
+
+
+
+            <!-- Tortilla de patatas -->
+            <a href="dishes/tortilla.html"
+               class="dish-card">
+
+                <div class="dish-image">
+
+                    <img
+                        src="assets/images/tortilla.jpg"
+                        alt="Spanish tortilla de patatas">
+
+                    <span class="dish-number">
+                        03
+                    </span>
+
+                </div>
+
+
+                <div class="dish-content">
+
+                    <div class="dish-title-row">
+
+                        <h2>Tortilla de patatas</h2>
+
+                        <span class="dish-arrow" aria-hidden="true">
+                            →
+                        </span>
+
+                    </div>
+
+
+                    <p data-i18n="tortillaDescription">
+
+                        A traditional Spanish omelette prepared
+                        with potatoes and eggs.
+
+                    </p>
+
+
+                    <div class="dish-meta">
+
+                        <span class="time-icon" aria-hidden="true">
+                            ◷
+                        </span>
+
+                        <span data-i18n="tortillaTime">
+                            About 45 minutes
+                        </span>
+
+                    </div>
+
+
+                    <span class="dish-link"
+                          data-i18n="viewRecipe">
+
+                        View recipe
+
+                    </span>
+
+                </div>
+
+            </a>
+
+
+
+            <!-- Churros -->
+            <a href="dishes/churros.html"
+               class="dish-card">
+
+                <div class="dish-image">
+
+                    <img
+                        src="assets/images/churros.jpg"
+                        alt="Spanish churros with chocolate sauce">
+
+                    <span class="dish-number">
+                        04
+                    </span>
+
+                </div>
+
+
+                <div class="dish-content">
+
+                    <div class="dish-title-row">
+
+                        <h2>Churros</h2>
+
+                        <span class="dish-arrow" aria-hidden="true">
+                            →
+                        </span>
+
+                    </div>
+
+
+                    <p data-i18n="churrosDescription">
+
+                        Crispy fried dough pastries often served
+                        with a cup of thick chocolate.
+
+                    </p>
+
+
+                    <div class="dish-meta">
+
+                        <span class="time-icon" aria-hidden="true">
+                            ◷
+                        </span>
+
+                        <span data-i18n="churrosTime">
+                            About 35 minutes
+                        </span>
+
+                    </div>
+
+
+                    <span class="dish-link"
+                          data-i18n="viewRecipe">
+
+                        View recipe
+
+                    </span>
+
+                </div>
+
+            </a>
+
+
+        </section>
+
+
+        <!-- Bottom information -->
+        <section class="dishes-note">
+
+            <span class="note-icon" aria-hidden="true">
+                ☀
+            </span>
+
+
+            <div>
+
+                <h2 data-i18n="dishesNoteTitle">
+
+                    Something for everyone!
+
+                </h2>
+
+
+                <p data-i18n="dishesNoteText">
+
+                    From savoury traditional meals to sweet desserts,
+                    our selection offers a little taste of Spain.
+
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <p data-i18n="footerText">
+
+            Spanish National Cuisine — Learn. Cook. Have fun!
+
+        </p>
+
+        <p class="footer-small">
+
+            © 2026 Spanish National Cuisine Project
+
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>
