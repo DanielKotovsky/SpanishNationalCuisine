@@ -59,7 +59,29 @@ const translations = {
         closingTitle: "Ready to discover Spanish cuisine?",
         closingText: "Explore our dishes and get ready to cook!",
 
-        footerText: "Spanish National Cuisine — Learn. Cook. Have fun!"
+        footerText: "Spanish National Cuisine — Learn. Cook. Have fun!",
+
+       
+        dishesEyebrow: "A taste of Spain",
+        dishesTitle: "Discover Spanish Cuisine",
+        dishesDescription: "Explore our selection of traditional Spanish dishes. Choose a dish to discover its ingredients, preparation process and interesting history!",
+
+        paellaDescription: "A famous Spanish rice dish traditionally prepared with saffron and various ingredients.",
+        paellaTime: "About 60 minutes",
+
+        gazpachoDescription: "A refreshing cold soup made primarily from tomatoes and fresh vegetables.",
+        gazpachoTime: "About 20 minutes",
+
+        tortillaDescription: "A traditional Spanish omelette prepared with potatoes and eggs.",
+        tortillaTime: "About 45 minutes",
+
+        churrosDescription: "Crispy fried dough pastries often served with a cup of thick chocolate.",
+        churrosTime: "About 35 minutes",
+
+        viewRecipe: "View recipe",
+
+        dishesNoteTitle: "Something for everyone!",
+        dishesNoteText: "From savoury traditional meals to sweet desserts, our selection offers a little taste of Spain."
     },
 
 
@@ -117,7 +139,29 @@ const translations = {
         closingTitle: "Готовы открыть для себя испанскую кухню?",
         closingText: "Изучите наши блюда и приготовьтесь к готовке!",
 
-        footerText: "Испанская национальная кухня — Учимся. Готовим. Веселимся!"
+        footerText: "Испанская национальная кухня — Учимся. Готовим. Веселимся!",
+
+       
+        dishesEyebrow: "Вкус Испании",
+        dishesTitle: "Откройте для себя испанскую кухню",
+        dishesDescription: "Познакомьтесь с нашей подборкой традиционных испанских блюд. Выберите блюдо, чтобы узнать о его ингредиентах, приготовлении и интересной истории!",
+
+        paellaDescription: "Знаменитое испанское блюдо из риса, которое традиционно готовят с шафраном и различными ингредиентами.",
+        paellaTime: "Примерно 60 минут",
+
+        gazpachoDescription: "Освежающий холодный суп, приготовленный преимущественно из помидоров и свежих овощей.",
+        gazpachoTime: "Примерно 20 минут",
+
+        tortillaDescription: "Традиционный испанский омлет, приготовленный из картофеля и яиц.",
+        tortillaTime: "Примерно 45 минут",
+
+        churrosDescription: "Хрустящие жареные изделия из теста, которые часто подают с густым шоколадом.",
+        churrosTime: "Примерно 35 минут",
+
+        viewRecipe: "Посмотреть рецепт",
+
+        dishesNoteTitle: "Каждый найдёт что-то для себя!",
+        dishesNoteText: "От традиционных сытных блюд до сладких десертов — наша подборка позволит немного познакомиться с Испанией."
     },
 
 
@@ -175,7 +219,29 @@ const translations = {
         closingTitle: "¿Listo para descubrir la cocina española?",
         closingText: "¡Explora nuestros platos y prepárate para cocinar!",
 
-        footerText: "Cocina Nacional Española — Aprende. Cocina. ¡Diviértete!"
+        footerText: "Cocina Nacional Española — Aprende. Cocina. ¡Diviértete!",
+
+       
+        dishesEyebrow: "El sabor de España",
+        dishesTitle: "Descubre la cocina española",
+        dishesDescription: "Explora nuestra selección de platos tradicionales españoles. Elige un plato para descubrir sus ingredientes, preparación e interesante historia.",
+
+        paellaDescription: "Un famoso plato español de arroz que tradicionalmente se prepara con azafrán y diversos ingredientes.",
+        paellaTime: "Aproximadamente 60 minutos",
+
+        gazpachoDescription: "Una refrescante sopa fría preparada principalmente con tomates y verduras frescas.",
+        gazpachoTime: "Aproximadamente 20 minutos",
+
+        tortillaDescription: "Una tortilla española tradicional preparada con patatas y huevos.",
+        tortillaTime: "Aproximadamente 45 minutos",
+
+        churrosDescription: "Dulces de masa frita y crujiente que suelen servirse con chocolate espeso.",
+        churrosTime: "Aproximadamente 35 minutos",
+
+        viewRecipe: "Ver receta",
+
+        dishesNoteTitle: "¡Hay algo para todos!",
+        dishesNoteText: "Desde platos tradicionales hasta postres dulces, nuestra selección ofrece un pequeño sabor de España."
     }
 
 };
