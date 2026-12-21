@@ -61,42 +61,42 @@ const recipeData = {
                       {
                           title: "Prepare the ingredients",
                           text: "Cut the chicken into small, evenly sized pieces. Slice the chorizo. Finely chop the onion, bell pepper and garlic. Measure the rice, peas and stock. If using frozen shrimp, thaw them beforehand and pat them dry.",
-                          image: "Prepare the ingredients"
+                          image: "../assets/images/steps/paella-step-1.jpg"
                       },
                       {
                           title: "Brown the chicken and chorizo",
                           text: "Heat 1 tablespoon of olive oil in a wide, deep frying pan over medium heat. Add the chicken, season lightly with salt and pepper, and cook until golden on the outside and cooked through in the centre. Transfer to a plate. Add the chorizo and cook for 2–3 minutes until lightly browned. Remove it and keep it with the chicken.",
-                          image: "Brown the chicken and chorizo"
+                          image: "../assets/images/steps/paella-step-2.jpg"
                       },
                       {
                           title: "Cook the vegetables",
                           text: "Add another tablespoon of olive oil to the same pan. Add the onion and red pepper and cook for about 5 minutes, stirring occasionally, until softened. Add the garlic and cook for another minute. Stir in the tomato paste and paprika.",
-                          image: "Cook the vegetables"
+                          image: "../assets/images/steps/paella-step-3.jpg"
                       },
                       {
                           title: "Toast the rice",
                           text: "Add the rice to the pan. Stir for approximately 2 minutes so that the grains become coated with the vegetable mixture and lightly toasted. Spread the rice evenly across the bottom of the pan.",
-                          image: "Toast the rice"
+                          image: "../assets/images/steps/paella-step-4.jpg"
                       },
                       {
                           title: "Add the stock and saffron",
                           text: "Warm the chicken stock and mix in the saffron. Pour the stock into the pan and add the bay leaf. Bring everything to a gentle boil. From this point, avoid stirring the rice so that it can cook evenly.",
-                          image: "Add the stock and saffron"
+                          image: "../assets/images/steps/paella-step-5.jpg"
                       },
                       {
                           title: "Cook the rice",
                           text: "Reduce the heat to low, cover the pan and simmer for approximately 15 minutes. Check the rice near the end of cooking. It should become tender while absorbing most of the liquid. If it is still firm and the pan is dry, add a little more hot stock.",
-                          image: "Cook the rice"
+                          image: "../assets/images/steps/paella-step-6.jpg"
                       },
                       {
                           title: "Add the chicken, chorizo and peas",
                           text: "Return the cooked chicken and chorizo to the pan. Add the peas and thyme, spreading them evenly over the rice. Cover and cook for another 3–5 minutes, until everything is hot and the flavours have combined.",
-                          image: "Add chicken and peas"
+                          image: "../assets/images/steps/paella-step-7.jpg"
                       },
                       {
                           title: "Cook the shrimp and finish",
                           text: "Heat the remaining tablespoon of olive oil in a separate frying pan. Season the shrimp lightly and cook until they turn pink, opaque and are cooked through. Arrange them over the paella. Remove the bay leaf, cover the paella and let it rest for 5 minutes. Serve with lemon wedges.",
-                          image: "Finished chicken paella"
+                          image: "../assets/images/steps/paella-step-8.jpg"
                       }
                   ],
                 history: "Paella originated in the region of Valencia, on Spain's eastern coast. It developed as a rural dish, prepared by farmers using rice and ingredients that were available locally. Traditional Valencian paella commonly includes rice, chicken, rabbit and beans. Seafood versions became popular in coastal areas. Today, paella is enjoyed throughout Spain and internationally.",
@@ -142,42 +142,42 @@ const recipeData = {
                       {
                           title: "Подготовьте ингредиенты",
                           text: "Нарежьте курицу небольшими одинаковыми кусочками. Нарежьте чоризо кружочками. Мелко нарежьте лук, красный перец и чеснок. Отмерьте рис, горошек и бульон. Если креветки замороженные, заранее разморозьте их и обсушите.",
-                          image: "Подготовка ингредиентов"
+                          image: "../assets/images/steps/paella-step-1.jpg"
                       },
                       {
                           title: "Обжарьте курицу и чоризо",
                           text: "Разогрейте 1 столовую ложку оливкового масла в широкой глубокой сковороде на среднем огне. Добавьте курицу, слегка посолите и поперчите. Готовьте до золотистой корочки снаружи и полной готовности внутри. Переложите на тарелку. В той же сковороде обжарьте чоризо в течение 2–3 минут. Переложите к курице.",
-                          image: "Обжарка курицы и чоризо"
+                          image: "../assets/images/steps/paella-step-2.jpg"
                       },
                       {
                           title: "Приготовьте овощи",
                           text: "Добавьте в сковороду ещё одну столовую ложку оливкового масла. Положите лук и красный перец. Готовьте около 5 минут, периодически помешивая, пока овощи не станут мягкими. Добавьте чеснок и готовьте ещё минуту. Затем вмешайте томатную пасту и паприку.",
-                          image: "Приготовление овощей"
+                          image: "../assets/images/steps/paella-step-3.jpg"
                       },
                       {
                           title: "Обжарьте рис",
                           text: "Добавьте рис в сковороду. Перемешивайте примерно 2 минуты, чтобы зёрна покрылись овощной смесью и слегка поджарились. Равномерно распределите рис по дну сковороды.",
-                          image: "Обжарка риса"
+                          image: "../assets/images/steps/paella-step-4.jpg"
                       },
                       {
                           title: "Добавьте бульон и шафран",
                           text: "Подогрейте куриный бульон и добавьте в него шафран. Влейте бульон в сковороду и положите лавровый лист. Доведите до лёгкого кипения. После этого старайтесь не перемешивать рис, чтобы он приготовился равномерно.",
-                          image: "Добавление бульона и шафрана"
+                          image: "../assets/images/steps/paella-step-5.jpg"
                       },
                       {
                           title: "Приготовьте рис",
                           text: "Уменьшите огонь до слабого, накройте сковороду крышкой и готовьте около 15 минут. Ближе к концу проверьте рис: он должен стать мягким и впитать большую часть жидкости. Если рис ещё твёрдый, а жидкость уже испарилась, добавьте немного горячего бульона.",
-                          image: "Приготовление риса"
+                          image: "../assets/images/steps/paella-step-6.jpg"
                       },
                       {
                           title: "Добавьте курицу, чоризо и горошек",
                           text: "Верните курицу и чоризо в сковороду. Добавьте зелёный горошек и тимьян, равномерно распределив их по рису. Накройте крышкой и готовьте ещё 3–5 минут, чтобы все ингредиенты хорошо прогрелись.",
-                          image: "Добавление курицы и горошка"
+                          image: "../assets/images/steps/paella-step-7.jpg"
                       },
                       {
                           title: "Приготовьте креветки и завершите блюдо",
                           text: "Разогрейте оставшуюся столовую ложку оливкового масла в отдельной сковороде. Слегка посолите креветки и готовьте, пока они не станут розовыми, непрозрачными и полностью готовыми. Разложите их поверх паэльи. Удалите лавровый лист, накройте блюдо и оставьте на 5 минут. Подавайте с дольками лимона.",
-                          image: "Готовая паэлья с курицей"
+                          image: "../assets/images/steps/paella-step-8.jpg"
                       }
                   ],
                 history: "Паэлья появилась в испанском регионе Валенсия, расположенном на восточном побережье страны. Изначально это было деревенское блюдо, которое готовили фермеры из риса и доступных местных продуктов. В традиционную валенсийскую паэлью часто добавляют курицу, кролика и фасоль. Морские варианты стали популярны в прибрежных районах.",
@@ -223,42 +223,42 @@ const recipeData = {
                    {
                        title: "Prepara los ingredientes",
                        text: "Corta el pollo en trozos pequeños y uniformes. Corta el chorizo en rodajas. Pica finamente la cebolla, el pimiento y el ajo. Prepara el arroz, los guisantes y el caldo. Si las gambas están congeladas, descongélalas y sécalas antes de cocinarlas.",
-                       image: "Preparación de los ingredientes"
+                       image: "../assets/images/steps/paella-step-1.jpg"
                    },
                    {
                        title: "Dora el pollo y el chorizo",
                        text: "Calienta una cucharada de aceite de oliva en una sartén ancha y profunda a fuego medio. Añade el pollo, salpimienta ligeramente y cocínalo hasta que esté dorado por fuera y completamente hecho por dentro. Retíralo a un plato. En la misma sartén, cocina el chorizo durante 2–3 minutos hasta que esté ligeramente dorado. Retíralo y resérvalo con el pollo.",
-                       image: "Dorar el pollo y el chorizo"
+                       image: "../assets/images/steps/paella-step-2.jpg"
                    },
                    {
                        title: "Cocina las verduras",
                        text: "Añade otra cucharada de aceite a la sartén. Incorpora la cebolla y el pimiento rojo. Cocínalos durante unos 5 minutos, removiendo de vez en cuando, hasta que estén blandos. Añade el ajo y cocina un minuto más. Incorpora el concentrado de tomate y el pimentón.",
-                       image: "Cocinar las verduras"
+                       image: "../assets/images/steps/paella-step-3.jpg"
                    },
                    {
                        title: "Tuesta el arroz",
                        text: "Añade el arroz a la sartén. Remueve durante unos 2 minutos para que los granos se impregnen de la mezcla de verduras y se tuesten ligeramente. Distribuye el arroz de manera uniforme por el fondo de la sartén.",
-                       image: "Tostar el arroz"
+                       image: "../assets/images/steps/paella-step-4.jpg"
                    },
                    {
                        title: "Añade el caldo y el azafrán",
                        text: "Calienta el caldo de pollo y añade el azafrán. Vierte el caldo en la sartén e incorpora la hoja de laurel. Lleva la mezcla a un hervor suave. A partir de este momento, evita remover el arroz para que se cocine uniformemente.",
-                       image: "Añadir el caldo y el azafrán"
+                       image: "../assets/images/steps/paella-step-5.jpg"
                    },
                    {
                        title: "Cocina el arroz",
                        text: "Baja el fuego, tapa la sartén y cocina durante unos 15 minutos. Comprueba el arroz hacia el final: debe estar tierno y haber absorbido la mayor parte del líquido. Si todavía está duro y la sartén se ha quedado seca, añade un poco más de caldo caliente.",
-                       image: "Cocinar el arroz"
+                       image: "../assets/images/steps/paella-step-6.jpg"
                    },
                    {
                        title: "Incorpora el pollo, el chorizo y los guisantes",
                        text: "Vuelve a poner el pollo y el chorizo en la sartén. Añade los guisantes y el tomillo, distribuyéndolos sobre el arroz. Tapa y cocina durante otros 3–5 minutos para que todos los ingredientes se calienten bien.",
-                       image: "Añadir el pollo y los guisantes"
+                       image: "../assets/images/steps/paella-step-7.jpg"
                    },
                    {
                        title: "Cocina las gambas y termina el plato",
                        text: "Calienta la última cucharada de aceite de oliva en otra sartén. Salpimienta ligeramente las gambas y cocínalas hasta que estén rosadas, opacas y completamente hechas. Colócalas encima de la paella. Retira la hoja de laurel, tapa y deja reposar durante 5 minutos. Sirve con rodajas de limón.",
-                       image: "Paella de pollo terminada"
+                       image: "../assets/images/steps/paella-step-8.jpg"
                    }
                ],
                 history: "La paella nació en la región de Valencia, en la costa este de España. Originalmente era un plato rural preparado por agricultores con arroz e ingredientes disponibles en la zona. La paella valenciana tradicional suele incluir arroz, pollo, conejo y judías. Las versiones con mariscos se hicieron populares en las zonas costeras.",
@@ -305,42 +305,42 @@ const recipeData = {
                    {
                        title: "Die Zutaten vorbereiten",
                        text: "Schneide das Hähnchenfleisch in kleine, gleichmäßige Stücke. Schneide die Chorizo in Scheiben. Hacke Zwiebel, Paprika und Knoblauch fein. Stelle Reis, Erbsen und Brühe bereit. Falls die Garnelen gefroren sind, taue sie vorher auf und tupfe sie trocken.",
-                       image: "Die Zutaten vorbereiten"
+                       image: "../assets/images/steps/paella-step-1.jpg"
                    },
                    {
                        title: "Hähnchen und Chorizo anbraten",
                        text: "Erhitze einen Esslöffel Olivenöl in einer breiten, tiefen Pfanne bei mittlerer Hitze. Gib das Hähnchenfleisch hinzu, würze es leicht mit Salz und Pfeffer und brate es, bis es außen goldbraun und innen vollständig durchgegart ist. Nimm es aus der Pfanne. Brate die Chorizo in derselben Pfanne 2–3 Minuten leicht an. Nimm sie heraus und stelle sie zum Hähnchen.",
-                       image: "Hähnchen und Chorizo anbraten"
+                       image: "../assets/images/steps/paella-step-2.jpg"
                    },
                    {
                        title: "Das Gemüse zubereiten",
                        text: "Gib einen weiteren Esslöffel Olivenöl in die Pfanne. Füge Zwiebel und Paprika hinzu und brate sie etwa 5 Minuten, bis sie weich sind. Rühre gelegentlich um. Gib den Knoblauch dazu und brate alles eine weitere Minute. Rühre anschließend Tomatenmark und Paprikapulver ein.",
-                       image: "Das Gemüse zubereiten"
+                       image: "../assets/images/steps/paella-step-3.jpg"
                    },
                    {
                        title: "Den Reis anrösten",
                        text: "Gib den Reis in die Pfanne und rühre etwa 2 Minuten, damit die Körner mit der Gemüsemischung bedeckt werden und leicht angeröstet sind. Verteile den Reis gleichmäßig auf dem Pfannenboden.",
-                       image: "Den Reis anrösten"
+                       image: "../assets/images/steps/paella-step-4.jpg"
                    },
                    {
                        title: "Brühe und Safran hinzufügen",
                        text: "Erwärme die Hühnerbrühe und gib den Safran dazu. Gieße die Brühe in die Pfanne und füge das Lorbeerblatt hinzu. Bringe alles zum leichten Kochen. Rühre den Reis ab diesem Zeitpunkt möglichst nicht mehr um, damit er gleichmäßig gart.",
-                       image: "Brühe und Safran hinzufügen"
+                       image: "../assets/images/steps/paella-step-5.jpg"
                    },
                    {
                        title: "Den Reis garen",
                        text: "Reduziere die Hitze, setze einen Deckel auf die Pfanne und lasse alles etwa 15 Minuten köcheln. Prüfe gegen Ende, ob der Reis weich ist und den größten Teil der Flüssigkeit aufgenommen hat. Falls er noch fest ist und die Pfanne trocken wird, gib etwas heiße Brühe hinzu.",
-                       image: "Den Reis garen"
+                       image: "../assets/images/steps/paella-step-6.jpg"
                    },
                    {
                        title: "Hähnchen, Chorizo und Erbsen hinzufügen",
                        text: "Gib das gegarte Hähnchenfleisch und die Chorizo zurück in die Pfanne. Füge Erbsen und Thymian hinzu und verteile alles gleichmäßig auf dem Reis. Decke die Pfanne ab und gare alles weitere 3–5 Minuten.",
-                       image: "Hähnchen und Erbsen hinzufügen"
+                       image: "../assets/images/steps/paella-step-7.jpg"
                    },
                    {
                        title: "Die Garnelen garen und das Gericht fertigstellen",
                        text: "Erhitze den letzten Esslöffel Olivenöl in einer separaten Pfanne. Würze die Garnelen leicht und brate sie, bis sie rosa, undurchsichtig und vollständig gar sind. Verteile sie auf der Paella. Entferne das Lorbeerblatt, decke die Pfanne ab und lasse das Gericht 5 Minuten ruhen. Serviere es mit Zitronenspalten.",
-                       image: "Fertige Hähnchen-Paella"
+                       image: "../assets/images/steps/paella-step-8.jpg"
                    }
                ],
                    history: "Die Paella stammt aus der Region Valencia an der Ostküste Spaniens. Ursprünglich war sie ein ländliches Gericht, das von Bauern mit Reis und regional verfügbaren Zutaten zubereitet wurde. Die traditionelle valencianische Paella enthält häufig Reis, Hähnchen, Kaninchen und Bohnen. Varianten mit Meeresfrüchten wurden in den Küstenregionen beliebt. Heute wird Paella in ganz Spanien und auch international gegessen.",
@@ -387,42 +387,42 @@ const recipeData = {
                    {
                        title: "Sagatavo sastāvdaļas",
                        text: "Sagriez vistas gaļu nelielos, vienāda izmēra gabaliņos. Sagriez čorizo desu šķēlītēs. Smalki sakapā sīpolu, papriku un ķiploku. Sagatavo rīsus, zirnīšus un buljonu. Ja garneles ir saldētas, iepriekš tās atkausē un nosusini.",
-                       image: "Sastāvdaļu sagatavošana"
+                       image: "../assets/images/steps/paella-step-1.jpg"
                    },
                    {
                        title: "Apcep vistu un čorizo",
                        text: "Uzkarsē vienu ēdamkaroti olīveļļas platā, dziļā pannā uz vidējas uguns. Pievieno vistas gaļu, viegli pievieno sāli un piparus un cep, līdz tā ir zeltaina no ārpuses un pilnībā izcepusies vidū. Izņem vistu no pannas. Tajā pašā pannā 2–3 minūtes apcep čorizo, līdz tā viegli apbrūnē. Izņem to un noliec kopā ar vistu.",
-                       image: "Vistas un čorizo apcepšana"
+                       image: "../assets/images/steps/paella-step-2.jpg"
                    },
                    {
                        title: "Pagatavo dārzeņus",
                        text: "Pannā pievieno vēl vienu ēdamkaroti olīveļļas. Pievieno sīpolu un sarkano papriku. Cep apmēram 5 minūtes, ik pa laikam apmaisot, līdz dārzeņi kļūst mīksti. Pievieno ķiploku un cep vēl vienu minūti. Iemaisi tomātu pastu un paprikas pulveri.",
-                       image: "Dārzeņu pagatavošana"
+                       image: "../assets/images/steps/paella-step-3.jpg"
                    },
                    {
                        title: "Apcep rīsus",
                        text: "Pievieno pannā rīsus. Maisi apmēram 2 minūtes, lai rīsu graudi pārklātos ar dārzeņu maisījumu un viegli apceptos. Vienmērīgi izlīdzini rīsus pa pannas dibenu.",
-                       image: "Rīsu apcepšana"
+                       image: "../assets/images/steps/paella-step-4.jpg"
                    },
                    {
                        title: "Pievieno buljonu un safrānu",
                        text: "Uzsildi vistas buljonu un pievieno tam safrānu. Ielej buljonu pannā un pievieno lauru lapu. Uzkarsē līdz vieglai vārīšanās temperatūrai. No šī brīža centies rīsus vairs nemaisīt, lai tie vienmērīgi pagatavotos.",
-                       image: "Buljona un safrāna pievienošana"
+                       image: "../assets/images/steps/paella-step-5.jpga"
                    },
                    {
                        title: "Pagatavo rīsus",
                        text: "Samazini uguni, uzliec pannai vāku un sautē apmēram 15 minūtes. Gatavošanas beigās pārbaudi rīsus: tiem jābūt mīkstiem un jāuzsūc lielākā daļa šķidruma. Ja rīsi vēl ir cieti un šķidrums ir iztvaikojis, pievieno nedaudz karsta buljona.",
-                       image: "Rīsu pagatavošana"
+                       image: "../assets/images/steps/paella-step-6.jpg"
                    },
                    {
                        title: "Pievieno vistu, čorizo un zirnīšus",
                        text: "Ieliec pannā atpakaļ pagatavoto vistas gaļu un čorizo. Pievieno zaļos zirnīšus un timiānu, vienmērīgi izklājot tos pa rīsiem. Uzliec vāku un gatavo vēl 3–5 minūtes, lai visas sastāvdaļas labi uzsiltu.",
-                       image: "Vistas un zirnīšu pievienošana"
+                       image: "../assets/images/steps/paella-step-7.jpg"
                    },
                    {
                        title: "Pagatavo garneles un pabeidz ēdienu",
                        text: "Atsevišķā pannā uzkarsē atlikušo ēdamkaroti olīveļļas. Viegli pievieno garnelēm sāli un piparus un cep, līdz tās kļūst rozā, necaurspīdīgas un ir pilnībā gatavas. Izvieto garneles virs paeljas. Izņem lauru lapu, uzliec pannai vāku un ļauj ēdienam nostāvēties 5 minūtes. Pasniedz ar citrona daiviņām.",
-                       image: "Gatavā vistas paelja"
+                       image: "../assets/images/steps/paella-step-8.jpg"
                    }
                ],
                 history: "Paeljas izcelsme meklējama Valensijas reģionā Spānijas austrumu piekrastē. Sākotnēji tas bija lauku ēdiens, ko zemnieki gatavoja no rīsiem un vietēji pieejamām sastāvdaļām. Tradicionālajā Valensijas paeljā bieži izmanto rīsus, vistas gaļu, truša gaļu un pupiņas. Piekrastes reģionos kļuva populāras arī jūras velšu versijas. Mūsdienās paelju bauda visā Spānijā un arī citās pasaules valstīs.",
@@ -497,32 +497,32 @@ const recipeData = {
                    {
                        title: "Prepare the onion",
                        text: "Peel and roughly chop the red onion. Place it in a small bowl and cover it with cold water. Leave it for 10 minutes, then drain thoroughly. This helps soften the onion's strong flavour.",
-                       image: "Chopped red onion soaking in cold water"
+                       image: "../assets/images/steps/gazpacho-step-1.jpg"
                    },
                    {
                        title: "Prepare the vegetables",
                        text: "Wash the tomatoes, bell pepper and cucumber. Remove the cores from the tomatoes and the seeds from the pepper. Cut the tomatoes, pepper and cucumber into medium-sized pieces. Peel and roughly chop the garlic.",
-                       image: "Fresh tomatoes cucumber and red pepper prepared for gazpacho"
+                       image: "../assets/images/steps/gazpacho-step-2.jpg"
                    },
                    {
                        title: "Blend the vegetables",
                        text: "Place the tomatoes, bell pepper, cucumber and garlic into a blender. If the blender is too full, blend the vegetables in two batches. Add the drained onion, salt and vinegar. Blend for about 2 minutes, until the mixture is smooth.",
-                       image: "Vegetables being blended for gazpacho"
+                       image: "../assets/images/steps/gazpacho-step-3.jpg"
                    },
                    {
                        title: "Add the olive oil",
                        text: "With the blender running at a low speed, slowly pour in the olive oil. Continue blending until the oil is fully incorporated and the soup has a smooth, slightly creamy texture.",
-                       image: "Olive oil being added to blended gazpacho"
+                       image: "../assets/images/steps/gazpacho-step-4.jpg"
                    },
                    {
                        title: "Strain and season the soup",
                        text: "Place a fine-mesh strainer over a large bowl. Pour the blended mixture through it, using a spoon or ladle to gently push the liquid through. Discard the remaining solids. Stir in the chilled tomato juice. Taste the soup and add more salt, pepper or vinegar if needed. If it is too thick, add a little cold water.",
-                       image: "Gazpacho being strained through a fine mesh strainer"
+                       image: "../assets/images/steps/gazpacho-step-5.jpg"
                    },
                    {
                        title: "Serve the gazpacho",
                        text: "Pour the soup into bowls or glasses and serve immediately. Since the ingredients and tomato juice were chilled beforehand, the gazpacho should already be refreshing. Finish with a drizzle of olive oil and, if desired, add croutons or finely diced vegetables.",
-                       image: "Finished Andalusian gazpacho served in bowls"
+                       image: "../assets/images/steps/gazpacho-step-6.jpg"
                    }
                ],
                 history: "Gazpacho is strongly associated with Andalusia, in southern Spain. Early versions of the soup existed long before tomatoes arrived in Europe from the Americas. They were made using bread, olive oil, vinegar, water and garlic. Tomatoes and peppers gradually became important ingredients, creating the familiar red gazpacho known today.",
@@ -572,32 +572,32 @@ const recipeData = {
                    {
                        title: "Подготовьте лук",
                        text: "Очистите красную луковицу и крупно нарежьте её. Положите лук в небольшую миску и залейте холодной водой. Оставьте на 10 минут, затем хорошо слейте воду. Это поможет смягчить резкий вкус лука.",
-                       image: "Нарезанный красный лук в холодной воде"
+                       image: "../assets/images/steps/gazpacho-step-1.jpg"
                    },
                    {
                        title: "Подготовьте овощи",
                        text: "Помойте помидоры, болгарский перец и огурец. Удалите плодоножки помидоров и семена из перца. Нарежьте помидоры, перец и огурец средними кусочками. Очистите и крупно нарежьте чеснок.",
-                       image: "Подготовленные помидоры огурец и красный перец"
+                       image: "../assets/images/steps/gazpacho-step-2.jpg"
                    },
                    {
                        title: "Измельчите овощи",
                        text: "Положите помидоры, болгарский перец, огурец и чеснок в блендер. Если чаша слишком полная, измельчайте овощи в два захода. Добавьте обсушенный лук, соль и уксус. Взбивайте около 2 минут до однородной массы.",
-                       image: "Измельчение овощей в блендере"
+                       image: "../assets/images/steps/gazpacho-step-3.jpg"
                    },
                    {
                        title: "Добавьте оливковое масло",
                        text: "Не выключая блендер, уменьшите скорость и постепенно влейте оливковое масло. Продолжайте взбивать, пока масло полностью не смешается с овощами, а суп не приобретёт гладкую, слегка кремовую текстуру.",
-                       image: "Добавление оливкового масла в гаспачо"
+                       image: "../assets/images/steps/gazpacho-step-4.jpg"
                    },
                    {
                        title: "Процедите и приправьте суп",
                        text: "Поставьте мелкое сито над большой миской. Перелейте через него овощную смесь, аккуратно помогая жидкости проходить с помощью ложки или половника. Оставшуюся мякоть удалите. Добавьте охлаждённый томатный сок и перемешайте. Попробуйте суп и при необходимости добавьте соль, перец или уксус. Если он слишком густой, добавьте немного холодной воды.",
-                       image: "Процеживание гаспачо через сито"
+                       image: "../assets/images/steps/gazpacho-step-5.jpg"
                    },
                    {
                        title: "Подавайте гаспачо",
                        text: "Разлейте суп по тарелкам или стаканам и подавайте сразу. Благодаря заранее охлаждённым ингредиентам и томатному соку гаспачо уже должно быть освежающим. Добавьте немного оливкового масла и, по желанию, украсьте гренками или мелко нарезанными овощами.",
-                       image: "Готовый андалусский гаспачо в тарелках"
+                       image: "../assets/images/steps/gazpacho-step-6.jpg"
                    }
                ],
                 history: "Гаспачо тесно связано с Андалусией на юге Испании. Первые варианты этого супа существовали ещё до появления помидоров в Европе. Их готовили из хлеба, оливкового масла, уксуса, воды и чеснока. Постепенно помидоры и перец стали важными ингредиентами, благодаря чему появился знакомый нам красный гаспачо.",
@@ -647,32 +647,32 @@ const recipeData = {
                    {
                        title: "Prepara la cebolla",
                        text: "Pela y corta la cebolla roja en trozos grandes. Colócala en un cuenco pequeño y cúbrela con agua fría. Déjala reposar durante 10 minutos y después escúrrela bien. Esto ayuda a suavizar su sabor intenso.",
-                       image: "Cebolla roja cortada en agua fría"
+                       image: "../assets/images/steps/gazpacho-step-1.jpg"
                    },
                    {
                        title: "Prepara las verduras",
                        text: "Lava los tomates, el pimiento y el pepino. Retira los tallos de los tomates y las semillas del pimiento. Corta los tomates, el pimiento y el pepino en trozos medianos. Pela y corta el ajo en trozos grandes.",
-                       image: "Tomates pepino y pimiento preparados"
+                       image: "../assets/images/steps/gazpacho-step-2.jpg"
                    },
                    {
                        title: "Tritura las verduras",
                        text: "Coloca los tomates, el pimiento, el pepino y el ajo en una batidora. Si está demasiado llena, tritura las verduras en dos tandas. Añade la cebolla escurrida, la sal y el vinagre. Tritura durante unos 2 minutos hasta obtener una mezcla homogénea.",
-                       image: "Verduras triturándose en una batidora"
+                       image: "../assets/images/steps/gazpacho-step-3.jpg"
                    },
                    {
                        title: "Añade el aceite de oliva",
                        text: "Sin apagar la batidora, baja la velocidad y vierte lentamente el aceite de oliva. Sigue batiendo hasta que el aceite se integre por completo y la sopa tenga una textura suave y ligeramente cremosa.",
-                       image: "Aceite de oliva añadido al gazpacho"
+                       image: "../assets/images/steps/gazpacho-step-4.jpg"
                    },
                    {
                        title: "Cuela y sazona la sopa",
                        text: "Coloca un colador de malla fina sobre un recipiente grande. Vierte la mezcla y ayúdate de una cuchara o un cucharón para pasar el líquido. Desecha los restos sólidos. Incorpora el zumo de tomate frío y mezcla bien. Prueba la sopa y añade más sal, pimienta o vinagre si es necesario. Si está demasiado espesa, agrega un poco de agua fría.",
-                       image: "Gazpacho pasando por un colador"
+                       image: "../assets/images/steps/gazpacho-step-5.jpg"
                    },
                    {
                        title: "Sirve el gazpacho",
                        text: "Reparte la sopa en cuencos o vasos y sírvela inmediatamente. Como los ingredientes y el zumo de tomate estaban fríos, el gazpacho ya debería estar refrescante. Termina con un chorrito de aceite de oliva y, si quieres, añade picatostes o verduras cortadas en dados pequeños.",
-                       image: "Gazpacho andaluz terminado y servido"
+                       image: "../assets/images/steps/gazpacho-step-6.jpg"
                    }
                ],
                 history: "El gazpacho está estrechamente relacionado con Andalucía, en el sur de España. Las primeras versiones de esta sopa existían mucho antes de que los tomates llegaran a Europa desde América. Se preparaban con pan, aceite de oliva, vinagre, agua y ajo. Poco a poco, los tomates y los pimientos se convirtieron en ingredientes importantes.",
@@ -722,32 +722,32 @@ const recipeData = {
                    {
                        title: "Die Zwiebel vorbereiten",
                        text: "Schäle die rote Zwiebel und schneide sie grob. Gib sie in eine kleine Schüssel und bedecke sie mit kaltem Wasser. Lasse sie 10 Minuten ziehen und gieße das Wasser anschließend ab. Dadurch wird der kräftige Zwiebelgeschmack milder.",
-                       image: "Gehackte rote Zwiebel in kaltem Wasser"
+                       image: "../assets/images/steps/gazpacho-step-1.jpg"
                    },
                    {
                        title: "Das Gemüse vorbereiten",
                        text: "Wasche Tomaten, Paprika und Gurke. Entferne die Stielansätze der Tomaten und die Kerne der Paprika. Schneide Tomaten, Paprika und Gurke in mittelgroße Stücke. Schäle den Knoblauch und hacke ihn grob.",
-                       image: "Vorbereitete Tomaten Gurke und Paprika"
+                       image: "../assets/images/steps/gazpacho-step-2.jpg"
                    },
                    {
                        title: "Das Gemüse pürieren",
                        text: "Gib Tomaten, Paprika, Gurke und Knoblauch in einen Mixer. Falls der Behälter zu voll ist, püriere das Gemüse in zwei Portionen. Füge die abgetropfte Zwiebel, Salz und Essig hinzu. Mixe alles etwa 2 Minuten lang, bis eine gleichmäßige Masse entsteht.",
-                       image: "Gemüse im Mixer pürieren"
+                       image: "../assets/images/steps/gazpacho-step-3.jpg"
                    },
                    {
                        title: "Das Olivenöl hinzufügen",
                        text: "Schalte den Mixer nicht aus, sondern reduziere die Geschwindigkeit und gieße das Olivenöl langsam hinein. Mixe weiter, bis sich das Öl vollständig verbunden hat und die Suppe eine glatte, leicht cremige Konsistenz bekommt.",
-                       image: "Olivenöl zum Gazpacho geben"
+                       image: "../assets/images/steps/gazpacho-step-4.jpg"
                    },
                    {
                        title: "Die Suppe abseihen und abschmecken",
                        text: "Stelle ein feinmaschiges Sieb über eine große Schüssel. Gieße die Mischung hindurch und streiche sie mit einem Löffel oder einer Schöpfkelle vorsichtig durch das Sieb. Entferne die festen Rückstände. Rühre den gekühlten Tomatensaft ein. Probiere die Suppe und würze sie bei Bedarf mit Salz, Pfeffer oder Essig nach. Falls sie zu dick ist, gib etwas kaltes Wasser hinzu.",
-                       image: "Gazpacho durch ein feines Sieb streichen"
+                       image: "../assets/images/steps/gazpacho-step-5.jpg"
                    },
                    {
                        title: "Das Gazpacho servieren",
                        text: "Fülle die Suppe in Schüsseln oder Gläser und serviere sie sofort. Da die Zutaten und der Tomatensaft vorher gekühlt wurden, sollte das Gazpacho bereits angenehm erfrischend sein. Verfeinere es mit etwas Olivenöl und garniere es nach Wunsch mit Croutons oder fein gewürfeltem Gemüse.",
-                       image: "Fertiges andalusisches Gazpacho"
+                       image: "../assets/images/steps/gazpacho-step-6.jpg"
                    }
                ],
                 history: "Gazpacho ist eng mit Andalusien im Süden Spaniens verbunden. Frühe Varianten dieser Suppe gab es bereits lange bevor Tomaten aus Amerika nach Europa kamen. Sie wurden aus Brot, Olivenöl, Essig, Wasser und Knoblauch zubereitet. Nach und nach wurden Tomaten und Paprika zu wichtigen Zutaten. So entstand die bekannte rote Gazpacho, die wir heute kennen.",
@@ -797,32 +797,32 @@ const recipeData = {
                    {
                        title: "Sagatavo sīpolu",
                        text: "Nomizo sarkano sīpolu un sagriez to lielākos gabalos. Ieliec sīpolu nelielā bļodā un pārlej ar aukstu ūdeni. Atstāj uz 10 minūtēm, pēc tam rūpīgi nolej ūdeni. Tas palīdzēs mazināt sīpola aso garšu.",
-                       image: "Sagriezts sarkanais sīpols aukstā ūdenī"
+                       image: "../assets/images/steps/gazpacho-step-1.jpg"
                    },
                    {
                        title: "Sagatavo dārzeņus",
                        text: "Nomazgā tomātus, papriku un gurķi. Izgriez tomātu kātiņu vietas un izņem paprikas sēklas. Sagriez tomātus, papriku un gurķi vidēja lieluma gabaliņos. Nomizo ķiploku un rupji sakapā to.",
-                       image: "Sagatavoti tomāti gurķis un paprika"
+                       image: "../assets/images/steps/gazpacho-step-2.jpg"
                    },
                    {
                        title: "Sablendē dārzeņus",
                        text: "Ieliec blenderī tomātus, papriku, gurķi un ķiploku. Ja blenderis ir pārāk pilns, sadali dārzeņus divās porcijās. Pievieno notecināto sīpolu, sāli un etiķi. Blendē aptuveni 2 minūtes, līdz iegūsti viendabīgu masu.",
-                       image: "Dārzeņu blendēšana"
+                       image: "../assets/images/steps/gazpacho-step-3.jpg"
                    },
                    {
                        title: "Pievieno olīveļļu",
                        text: "Neizslēdzot blenderi, samazini tā ātrumu un lēnām pievieno olīveļļu. Turpini blendēt, līdz eļļa ir pilnībā sajaukusies ar dārzeņiem un zupa kļūst viendabīga un nedaudz krēmīga.",
-                       image: "Olīveļļas pievienošana gaspačo"
+                       image: "../assets/images/steps/gazpacho-step-4.jpg"
                    },
                    {
                        title: "Nokās un pievieno garšvielas",
                        text: "Novieto smalku sietu virs lielas bļodas. Ielej tajā sablendēto masu un ar karoti vai kausu uzmanīgi izspied šķidrumu caur sietu. Atlikušās cietās daļiņas izmet. Pievieno atdzesētu tomātu sulu un samaisi. Nogaršo zupu un, ja nepieciešams, pievieno vēl sāli, piparus vai etiķi. Ja tā ir pārāk bieza, pievieno nedaudz auksta ūdens.",
-                       image: "Gaspačo izkāšana caur smalku sietu"
+                       image: "../assets/images/steps/gazpacho-step-5.jpg"
                    },
                    {
                        title: "Pasniedz gaspačo",
                        text: "Salej zupu bļodiņās vai glāzēs un pasniedz uzreiz. Tā kā sastāvdaļas un tomātu sula iepriekš ir atdzesētas, gaspačo jau būs patīkami atsvaidzinošs. Pārslaki ar olīveļļu un pēc vēlēšanās pievieno grauzdiņus vai smalki sagrieztus dārzeņus.",
-                       image: "Gatavs Andalūzijas gaspačo"
+                       image: "../assets/images/steps/gazpacho-step-6.jpg"
                    }
                ],
                 history: "Gaspačo ir cieši saistīts ar Andalūziju Spānijas dienvidos. Agrīnās šīs zupas versijas pastāvēja jau ilgi pirms tomātu ievešanas Eiropā no Amerikas. Tās gatavoja no maizes, olīveļļas, etiķa, ūdens un ķiplokiem. Pakāpeniski tomāti un paprika kļuva par nozīmīgām sastāvdaļām, radot mūsdienās pazīstamo sarkano gaspačo.",
@@ -882,32 +882,32 @@ const recipeData = {
                    {
                        title: "Prepare the potatoes and onion",
                        text: "Peel the potatoes and cut them in half lengthwise. Slice each half into thin pieces, approximately 3–4 mm thick. Peel the onion, cut it in half and slice it into thin half-moons. Try to keep the pieces similar in thickness so they cook evenly.",
-                       image: "Thinly sliced potatoes and onion"
+                       image: "../assets/images/steps/tortilla-step-1.jpg"
                    },
                    {
                        title: "Gently cook the potatoes and onion",
                        text: "Heat the olive oil in a deep frying pan over medium heat. Add the potatoes and onion, then reduce the heat to low. Cook gently for approximately 20 minutes, stirring occasionally. The potatoes should become soft and tender without turning crispy or deeply browned. Check that they can easily be pierced with a fork.",
-                       image: "Potatoes and onions gently cooking in olive oil"
+                       image: "../assets/images/steps/tortilla-step-2.jpg"
                    },
                    {
                        title: "Drain the potatoes",
                        text: "Remove the cooked potatoes and onion from the oil using a slotted spoon and place them in a heat-resistant bowl. Allow the excess oil to drain. Keep a little of the cooking oil for the next stage; the remaining oil can be saved for another recipe. Let the potatoes cool slightly before adding the eggs.",
-                       image: "Cooked potatoes and onions draining"
+                       image: "../assets/images/steps/tortilla-step-3.jpg"
                    },
                    {
                        title: "Prepare the egg mixture",
                        text: "Crack the eggs into a large mixing bowl. Add the salt, paprika and black pepper if using. Whisk until the yolks and whites are combined. Add the slightly cooled potatoes and onion. Mix gently so that the potato slices are coated with egg. Leave the mixture to rest for about 5 minutes.",
-                       image: "Potatoes mixed with beaten eggs"
+                       image: "../assets/images/steps/tortilla-step-4.jpg"
                    },
                    {
                        title: "Cook and turn the tortilla",
                        text: "Heat 2 tablespoons of the reserved olive oil in a non-stick frying pan over medium heat. Pour in the egg and potato mixture and spread it evenly. Cook for approximately 3–4 minutes, until the bottom is set and the edges begin to firm up. Place a flat plate slightly larger than the pan over it. Holding the plate firmly, carefully turn the tortilla onto the plate. Add another tablespoon of oil to the pan, then gently slide the tortilla back in with the uncooked side facing down. Cook for another 3–4 minutes, until the centre is set.",
-                       image: "Spanish tortilla being turned in a frying pan"
+                       image: "../assets/images/steps/tortilla-step-5.jpg"
                    },
                    {
                        title: "Rest and serve",
                        text: "Once both sides are golden and the centre is cooked to your preference, transfer the tortilla to a serving plate. Let it rest for approximately 5–10 minutes so that it holds its shape when sliced. Cut into wedges and serve warm or at room temperature.",
-                       image: "Finished Spanish potato tortilla cut into wedges"
+                       image: "../assets/images/steps/tortilla-step-6.jpg"
                    }
                ],
                 history: "Tortilla de patatas, also known as tortilla española, is one of the most recognizable dishes in Spain. Its exact origins are debated, but it became especially popular during the 19th century. Potatoes had arrived in Europe from the Americas centuries earlier and gradually became an important ingredient in Spanish cooking. The tortilla eventually became a common meal throughout the country.",
@@ -944,32 +944,32 @@ const recipeData = {
                    {
                        title: "Подготовьте картофель и лук",
                        text: "Очистите картофель и разрежьте каждую картофелину вдоль пополам. Нарежьте половинки тонкими ломтиками толщиной примерно 3–4 мм. Очистите лук, разрежьте пополам и нарежьте тонкими полукольцами. Старайтесь делать кусочки одинаковой толщины, чтобы они приготовились равномерно.",
-                       image: "Тонко нарезанные картофель и лук"
+                       image: "../assets/images/steps/tortilla-step-1.jpg"
                    },
                    {
                        title: "Медленно приготовьте картофель и лук",
                        text: "Разогрейте оливковое масло в глубокой сковороде на среднем огне. Добавьте картофель и лук, затем уменьшите огонь до слабого. Готовьте примерно 20 минут, периодически осторожно перемешивая. Картофель должен стать мягким, но не хрустящим и не сильно подрумяненным. Проверьте готовность вилкой: она должна легко входить в картофель.",
-                       image: "Картофель и лук медленно готовятся в оливковом масле"
+                       image: "../assets/images/steps/tortilla-step-2.jpg"
                    },
                    {
                        title: "Слейте лишнее масло",
                        text: "Достаньте приготовленные картофель и лук шумовкой и переложите в жаропрочную миску. Дайте лишнему маслу стечь. Сохраните немного масла для следующего этапа, а оставшееся можно использовать для другого блюда. Дайте картофелю немного остыть перед добавлением яиц.",
-                       image: "Готовые картофель и лук стекают от лишнего масла"
+                       image: "../assets/images/steps/tortilla-step-3.jpg"
                    },
                    {
                        title: "Приготовьте яичную смесь",
                        text: "Разбейте яйца в большую миску. Добавьте соль, паприку и чёрный перец, если используете. Взбейте до однородности. Добавьте слегка остывшие картофель и лук. Аккуратно перемешайте, чтобы ломтики картофеля покрылись яйцом. Оставьте смесь примерно на 5 минут.",
-                       image: "Картофель смешивается со взбитыми яйцами"
+                       image: "../assets/images/steps/tortilla-step-4.jpg"
                    },
                    {
                        title: "Приготовьте и переверните тортилью",
                        text: "Разогрейте 2 столовые ложки оставленного оливкового масла в антипригарной сковороде на среднем огне. Вылейте яично-картофельную смесь и равномерно распределите её. Готовьте примерно 3–4 минуты, пока нижняя часть не схватится, а края не станут плотнее. Накройте сковороду плоской тарелкой, которая немного шире её диаметра. Крепко удерживая тарелку, аккуратно переверните тортилью на неё. Добавьте в сковороду ещё одну столовую ложку масла и осторожно верните тортилью обратно, сырой стороной вниз. Готовьте ещё 3–4 минуты, пока середина не схватится.",
-                       image: "Переворачивание испанской тортильи на сковороде"
+                       image: "../assets/images/steps/tortilla-step-5.jpg"
                    },
                    {
                        title: "Дайте постоять и подавайте",
                        text: "Когда обе стороны станут золотистыми, а середина приготовится до желаемой степени, переложите тортилью на сервировочную тарелку. Оставьте её на 5–10 минут, чтобы она сохранила форму при нарезке. Нарежьте на порционные кусочки и подавайте тёплой или комнатной температуры.",
-                       image: "Готовая испанская тортилья, нарезанная на кусочки"
+                       image: "../assets/images/steps/tortilla-step-6.jpg"
                    }
                ],
                 history: "Тортилья де пататас, также известная как тортилья эспаньола, является одним из самых узнаваемых блюд Испании. Её точное происхождение остаётся предметом споров, но особую популярность блюдо приобрело в XIX веке. Картофель, привезённый в Европу из Америки, постепенно стал важным ингредиентом испанской кухни.",
@@ -1006,32 +1006,32 @@ const recipeData = {
                    {
                        title: "Prepara las patatas y la cebolla",
                        text: "Pela las patatas y córtalas por la mitad a lo largo. Corta cada mitad en rodajas finas de unos 3–4 mm de grosor. Pela la cebolla, córtala por la mitad y después en medias lunas finas. Intenta que los trozos tengan un grosor parecido para que se cocinen uniformemente.",
-                       image: "Patatas y cebolla cortadas en rodajas finas"
+                       image: "../assets/images/steps/tortilla-step-1.jpg"
                    },
                    {
                        title: "Cocina lentamente las patatas y la cebolla",
                        text: "Calienta el aceite de oliva en una sartén profunda a fuego medio. Añade las patatas y la cebolla y después baja el fuego. Cocina suavemente durante unos 20 minutos, removiendo de vez en cuando. Las patatas deben quedar blandas y tiernas, sin estar crujientes ni demasiado doradas. Comprueba que se pueden atravesar fácilmente con un tenedor.",
-                       image: "Patatas y cebolla cocinándose lentamente en aceite de oliva"
+                       image: "../assets/images/steps/tortilla-step-2.jpg"
                    },
                    {
                        title: "Escurre las patatas",
                        text: "Retira las patatas y la cebolla cocinadas con una espumadera y colócalas en un recipiente resistente al calor. Deja que escurra el exceso de aceite. Reserva un poco del aceite para el siguiente paso; puedes guardar el resto para otra receta. Deja que las patatas se enfríen ligeramente antes de añadir los huevos.",
-                       image: "Patatas y cebolla cocinadas escurriendo el aceite"
+                       image: "../assets/images/steps/tortilla-step-3.jpg"
                    },
                    {
                        title: "Prepara la mezcla de huevos",
                        text: "Casca los huevos en un bol grande. Añade la sal, el pimentón y la pimienta negra si los utilizas. Bate hasta que las claras y las yemas estén bien mezcladas. Incorpora las patatas y la cebolla ligeramente enfriadas. Mezcla suavemente para cubrir las patatas con el huevo. Deja reposar la mezcla durante unos 5 minutos.",
-                       image: "Patatas mezcladas con huevos batidos"
+                       image: "../assets/images/steps/tortilla-step-4.jpg"
                    },
                    {
                        title: "Cocina y da la vuelta a la tortilla",
                        text: "Calienta 2 cucharadas del aceite reservado en una sartén antiadherente a fuego medio. Vierte la mezcla de patatas y huevos y distribúyela uniformemente. Cocina durante unos 3–4 minutos, hasta que la parte inferior esté cuajada y los bordes comiencen a endurecerse. Coloca encima un plato plano un poco más grande que la sartén. Sujetándolo firmemente, da la vuelta a la tortilla con cuidado sobre el plato. Añade otra cucharada de aceite a la sartén y desliza suavemente la tortilla de nuevo, con el lado sin cocinar hacia abajo. Cocina otros 3–4 minutos, hasta que el centro esté cuajado.",
-                       image: "Tortilla española dándose la vuelta en una sartén"
+                       image: "../assets/images/steps/tortilla-step-5.jpg"
                    },
                    {
                        title: "Deja reposar y sirve",
                        text: "Cuando ambos lados estén dorados y el centro tenga el punto de cocción deseado, pasa la tortilla a un plato para servir. Déjala reposar durante unos 5–10 minutos para que mantenga su forma al cortarla. Córtala en porciones y sírvela caliente o a temperatura ambiente.",
-                       image: "Tortilla española terminada y cortada en porciones"
+                       image: "../assets/images/steps/tortilla-step-6.jpg"
                    }
                ],
                 history: "La tortilla de patatas, también conocida como tortilla española, es uno de los platos más reconocibles de España. Su origen exacto es objeto de debate, pero se hizo especialmente popular durante el siglo XIX. Las patatas llegaron a Europa desde América siglos antes y poco a poco se convirtieron en un ingrediente importante de la cocina española.",
@@ -1069,32 +1069,32 @@ const recipeData = {
                    {
                        title: "Kartoffeln und Zwiebel vorbereiten",
                        text: "Schäle die Kartoffeln und halbiere sie der Länge nach. Schneide jede Hälfte in dünne Scheiben von etwa 3–4 mm Dicke. Schäle die Zwiebel, halbiere sie und schneide sie anschließend in dünne Halbmonde. Achte darauf, dass die Stücke möglichst gleichmäßig dick sind, damit sie gleichmäßig garen.",
-                       image: "Dünn geschnittene Kartoffeln und Zwiebeln"
+                       image: "../assets/images/steps/tortilla-step-1.jpg"
                    },
                    {
                        title: "Kartoffeln und Zwiebel langsam garen",
                        text: "Erhitze das Olivenöl in einer tiefen Pfanne bei mittlerer Hitze. Gib Kartoffeln und Zwiebeln hinzu und reduziere anschließend die Hitze. Gare alles etwa 20 Minuten bei niedriger Temperatur und rühre gelegentlich vorsichtig um. Die Kartoffeln sollen weich und zart werden, aber nicht knusprig oder stark gebräunt sein. Prüfe mit einer Gabel, ob sie leicht durchstochen werden können.",
-                       image: "Kartoffeln und Zwiebeln garen langsam in Olivenöl"
+                       image: "../assets/images/steps/tortilla-step-2.jpg"
                    },
                    {
                        title: "Kartoffeln abtropfen lassen",
                        text: "Nimm die gegarten Kartoffeln und Zwiebeln mit einer Schaumkelle aus dem Öl und gib sie in eine hitzebeständige Schüssel. Lasse das überschüssige Öl abtropfen. Bewahre etwas Öl für den nächsten Schritt auf; das restliche Öl kannst du für ein anderes Gericht verwenden. Lasse die Kartoffeln etwas abkühlen, bevor du die Eier hinzufügst.",
-                       image: "Gegarte Kartoffeln und Zwiebeln abtropfen lassen"
+                       image: "../assets/images/steps/tortilla-step-3.jpg"
                    },
                    {
                        title: "Die Eiermischung vorbereiten",
                        text: "Schlage die Eier in eine große Schüssel. Füge Salz, Paprikapulver und nach Wunsch schwarzen Pfeffer hinzu. Verquirle alles, bis Eigelb und Eiweiß gut vermischt sind. Gib die leicht abgekühlten Kartoffeln und Zwiebeln dazu. Vermische alles vorsichtig, sodass die Kartoffelscheiben mit Ei bedeckt sind. Lasse die Mischung etwa 5 Minuten ruhen.",
-                       image: "Kartoffeln mit verquirlten Eiern vermischen"
+                       image: "../assets/images/steps/tortilla-step-4.jpg"
                    },
                    {
                        title: "Die Tortilla braten und wenden",
                        text: "Erhitze 2 Esslöffel des aufbewahrten Olivenöls in einer beschichteten Pfanne bei mittlerer Hitze. Gib die Kartoffel-Ei-Mischung hinein und verteile sie gleichmäßig. Brate sie etwa 3–4 Minuten, bis die Unterseite fest wird und die Ränder beginnen, sich zu setzen. Lege einen flachen Teller, der etwas größer als die Pfanne ist, darauf. Halte den Teller gut fest und wende die Tortilla vorsichtig darauf. Gib einen weiteren Esslöffel Öl in die Pfanne und schiebe die Tortilla vorsichtig mit der noch ungegarten Seite nach unten zurück. Brate sie weitere 3–4 Minuten, bis die Mitte fest ist.",
-                       image: "Spanisches Omelett in der Pfanne wenden"
+                       image: "../assets/images/steps/tortilla-step-5.jpg"
                    },
                    {
                        title: "Ruhen lassen und servieren",
                        text: "Sobald beide Seiten goldbraun sind und die Mitte den gewünschten Gargrad erreicht hat, lege die Tortilla auf einen Servierteller. Lasse sie etwa 5–10 Minuten ruhen, damit sie beim Schneiden ihre Form behält. Schneide sie in Stücke und serviere sie warm oder bei Zimmertemperatur.",
-                       image: "Fertige spanische Tortilla in Stücke geschnitten"
+                       image: "../assets/images/steps/tortilla-step-6.jpg"
                    }
                ],      
                 history: "Tortilla de patatas, auch als Tortilla española bekannt, ist eines der bekanntesten Gerichte Spaniens. Ihr genauer Ursprung ist umstritten, aber besonders im 19. Jahrhundert wurde sie sehr beliebt. Kartoffeln waren Jahrhunderte zuvor aus Amerika nach Europa gekommen und wurden nach und nach zu einer wichtigen Zutat der spanischen Küche. Schließlich wurde die Tortilla im ganzen Land zu einem beliebten Gericht.",
@@ -1131,32 +1131,32 @@ const recipeData = {
                    {
                        title: "Sagatavo kartupeļus un sīpolu",
                        text: "Nomizo kartupeļus un pārgriez tos gareniski uz pusēm. Katru pusi sagriez plānās, aptuveni 3–4 mm biezās šķēlītēs. Nomizo sīpolu, pārgriez to uz pusēm un sagriez plānos pusgredzenos. Centies saglabāt līdzīgu gabaliņu biezumu, lai tie pagatavotos vienmērīgi.",
-                       image: "Plānās šķēlītēs sagriezti kartupeļi un sīpols"
+                       image: "../assets/images/steps/tortilla-step-1.jpg"
                    },
                    {
                        title: "Lēni pagatavo kartupeļus un sīpolu",
                        text: "Uzkarsē olīveļļu dziļā pannā uz vidējas uguns. Pievieno kartupeļus un sīpolu, pēc tam samazini uguni. Lēni gatavo aptuveni 20 minūtes, ik pa laikam uzmanīgi apmaisot. Kartupeļiem jākļūst mīkstiem, bet ne kraukšķīgiem vai stipri apbrūninātiem. Pārbaudi gatavību ar dakšiņu — tai vajadzētu viegli iziet cauri kartupelim.",
-                       image: "Kartupeļi un sīpoli lēni gatavojas olīveļļā"
+                       image: "../assets/images/steps/tortilla-step-2.jpg"
                    },
                    {
                        title: "Nokās kartupeļus",
                        text: "Ar putu karoti izņem pagatavotos kartupeļus un sīpolus no eļļas un ievieto karstumizturīgā bļodā. Ļauj liekajai eļļai notecēt. Saglabā nedaudz eļļas nākamajam solim; pārējo vari izmantot citam ēdienam. Pirms olu pievienošanas ļauj kartupeļiem nedaudz atdzist.",
-                       image: "Pagatavoti kartupeļi un sīpoli notek no liekās eļļas"
+                       image: "../assets/images/steps/tortilla-step-3.jpg"
                    },
                    {
                        title: "Sagatavo olu maisījumu",
                        text: "Iesit olas lielā bļodā. Pievieno sāli, paprikas pulveri un, ja vēlies, melnos piparus. Sakuļ, līdz olu baltumi un dzeltenumi ir labi sajaukušies. Pievieno nedaudz atdzisušos kartupeļus un sīpolus. Uzmanīgi samaisi, lai kartupeļu šķēlītes pārklātos ar olu masu. Atstāj maisījumu nostāvēties aptuveni 5 minūtes.",
-                       image: "Kartupeļi sajaukti ar sakultām olām"
+                       image: "../assets/images/steps/tortilla-step-4.jpg"
                    },
                    {
                        title: "Cep un apgriez tortilju",
                        text: "Uzkarsē 2 ēdamkarotes saglabātās olīveļļas nepiedegošā pannā uz vidējas uguns. Ielej kartupeļu un olu maisījumu un vienmērīgi izlīdzini. Cep aptuveni 3–4 minūtes, līdz apakšējā daļa sarecē un malas kļūst stingrākas. Uzliec pannai plakanu šķīvi, kas ir nedaudz lielāks par pannas diametru. Stingri pieturot šķīvi, uzmanīgi apgriez tortilju uz tā. Pievieno pannā vēl vienu ēdamkaroti eļļas un uzmanīgi pārbīdi tortilju atpakaļ pannā ar neizcepto pusi uz leju. Cep vēl 3–4 minūtes, līdz vidus ir sarecējis.",
-                       image: "Spāņu tortiljas apgriešana pannā"
+                       image: "../assets/images/steps/tortilla-step-5.jpg"
                    },
                    {
                        title: "Ļauj atpūsties un pasniedz",
                        text: "Kad abas puses ir zeltainas un vidus ir pagatavots pēc tavas gaumes, pārliec tortilju uz pasniegšanas šķīvja. Ļauj tai nostāvēties aptuveni 5–10 minūtes, lai tā saglabātu formu griešanas laikā. Sagriez porcijās un pasniedz siltu vai istabas temperatūrā.",
-                       image: "Gatavā spāņu kartupeļu omlete sagriezta gabaliņos"
+                       image: "../assets/images/steps/tortilla-step-6.jpg"
                    }
                ],
                 history: "Tortilla de patatas, kas pazīstama arī kā tortilla española, ir viens no atpazīstamākajiem Spānijas ēdieniem. Tās precīza izcelsme joprojām tiek apspriesta, taču īpaši populāra tā kļuva 19. gadsimtā. Kartupeļi Eiropā no Amerikas bija nonākuši vairākus gadsimtus agrāk un pakāpeniski kļuva par nozīmīgu spāņu virtuves sastāvdaļu. Ar laiku tortilja kļuva par iecienītu ēdienu visā valstī.",
@@ -1231,32 +1231,32 @@ const recipeData = {
                    {
                        title: "Prepare the baking tray and ingredients",
                        text: "Preheat the oven to 200°C. Line a baking tray with baking paper. Measure all the ingredients before starting. Cut the butter into small pieces and chop the chocolate finely if you are making the optional sauce.",
-                       image: "Ingredients for homemade churros arranged on a kitchen counter"
+                       image: "../assets/images/steps/churros-step-1.jpg"
                    },
                    {
                        title: "Prepare the dough",
                        text: "Combine the water, butter, sugar and salt in a medium saucepan. Heat until the mixture boils and the butter has completely melted. Reduce the heat to low and add all the flour at once. Stir vigorously with a wooden spoon for approximately 1 minute, until the dough forms a smooth ball and pulls away from the sides of the saucepan.",
-                       image: "Choux pastry dough forming a ball in a saucepan"
+                       image: "../assets/images/steps/churros-step-2.jpg"
                    },
                    {
                        title: "Add the eggs and vanilla",
                        text: "Transfer the dough to a mixing bowl and let it cool for approximately 5 minutes. Add the vanilla extract, then beat in the eggs one at a time, mixing thoroughly after each addition. The dough may look separated at first, but continue mixing until it becomes smooth, thick and glossy.",
-                       image: "Eggs being incorporated into choux pastry dough"
+                       image: "../assets/images/steps/churros-step-3.jpg"
                    },
                    {
                        title: "Fry the churros",
                        text: "Fry the piped churros in hot oil until golden and crisp. Drain them well before adding the cinnamon-sugar coating.",
-                       image: "Churros fried"
+                       image: "../assets/images/steps/churros-step-4.jpg"
                    },
                    {
                        title: "Prepare the cinnamon-sugar coating",
                        text: "While the churros fry, combine the sugar and ground cinnamon in a shallow bowl. Once the churros are fried, remove them from the saucepan. Brush them lightly with melted butter while still warm, then roll them in the cinnamon-sugar mixture until evenly coated.",
-                       image: "Baked churros being coated with cinnamon sugar"
+                       image: "../assets/images/steps/churros-step-5.jpg"
                    },
                    {
                        title: "Make the chocolate sauce and serve",
                        text: "For the optional sauce, heat the cream in a small saucepan until it is steaming and just beginning to boil. Remove it from the heat and add the chopped chocolate, cinnamon and salt. Let it stand for 1 minute, then whisk until smooth and glossy. Serve the churros warm with the chocolate sauce.",
-                       image: "Golden churros served with chocolate dipping sauce"
+                       image: "../assets/images/steps/churros-step-6.jpg"
                    }
                ],
                 history: "Churros have a long history in Spanish cuisine. Their exact origins are uncertain, although one popular theory connects them to Spanish shepherds, who needed a simple pastry that could be prepared without an oven. Over time, churros became a popular street food and breakfast treat. Today, they are enjoyed throughout Spain, especially with thick hot chocolate.",
@@ -1306,32 +1306,32 @@ const recipeData = {
                    {
                        title: "Подготовьте противень и ингредиенты",
                        text: "Разогрейте духовку до 200°C. Застелите противень бумагой для выпечки. Заранее отмерьте все ингредиенты. Нарежьте сливочное масло небольшими кусочками, а шоколад мелко измельчите, если собираетесь готовить соус.",
-                       image: "Ингредиенты для домашних чуррос на кухонной поверхности"
+                       image: "../assets/images/steps/churros-step-1.jpg"
                    },
                    {
                        title: "Приготовьте тесто",
                        text: "Смешайте воду, сливочное масло, сахар и соль в средней кастрюле. Нагревайте до кипения, пока масло полностью не растает. Уменьшите огонь до слабого и сразу добавьте всю муку. Энергично перемешивайте деревянной ложкой примерно 1 минуту, пока тесто не соберётся в гладкий шар и не начнёт отходить от стенок кастрюли.",
-                       image: "Заварное тесто собирается в шар в кастрюле"
+                       image: "../assets/images/steps/churros-step-2.jpg"
                    },
                    {
                        title: "Добавьте яйца и ваниль",
                        text: "Переложите тесто в миску и дайте ему остыть примерно 5 минут. Добавьте ванильный экстракт, затем по одному введите яйца, тщательно перемешивая после каждого. Сначала тесто может выглядеть неоднородным, но продолжайте перемешивать, пока оно не станет гладким, густым и блестящим.",
-                       image: "Добавление яиц в заварное тесто"
+                       image: "../assets/images/steps/churros-step-3.jpg"
                    },
                    {
                        title: "Обжарьте чуррос",
                        text: "Обжарьте отсаженные чуррос в горячем масле до золотистого цвета и хрустящей корочки. Перед добавлением сахарно-коричной посыпки хорошо дайте стечь лишнему маслу.",
-                       image: "Чуррос жарятся в масле в кастрюле"
+                       image: "../assets/images/steps/churros-step-4.jpg"
                    },
                    {
                        title: "Приготовьте сахарно-коричную посыпку",
                        text: "Пока чуррос жарятся, смешайте сахар с молотой корицей в неглубокой миске. Достаньте готовые чуррос. Пока они ещё тёплые, слегка смажьте их растопленным сливочным маслом, а затем обваляйте в сахарно-коричной смеси.",
-                       image: "Запечённые чуррос покрывают сахаром с корицей"
+                       image: "../assets/images/steps/churros-step-5.jpg"
                    },
                    {
                        title: "Приготовьте шоколадный соус и подавайте",
                        text: "Для соуса нагрейте сливки в небольшой кастрюле, пока они не станут горячими и не начнут закипать. Снимите с огня и добавьте нарезанный шоколад, корицу и соль. Подождите 1 минуту, затем перемешайте венчиком до гладкой блестящей консистенции. Подавайте чуррос тёплыми с шоколадным соусом.",
-                       image: "Золотистые чуррос с шоколадным соусом"
+                       image: "../assets/images/steps/churros-step-6.jpg"
                    }
                ],
                 history: "Чуррос имеют давнюю историю в испанской кухне. Их точное происхождение неизвестно, однако одна из популярных теорий связывает их с испанскими пастухами, которым требовалась простая выпечка, которую можно приготовить без духовки. Со временем чуррос стали популярной уличной едой и завтраком.",
@@ -1380,32 +1380,32 @@ const recipeData = {
                    {
                        title: "Prepara la bandeja y los ingredientes",
                        text: "Precalienta el horno a 200°C. Cubre una bandeja de horno con papel vegetal. Mide todos los ingredientes antes de empezar. Corta la mantequilla en trozos pequeños y pica finamente el chocolate si vas a preparar la salsa opcional.",
-                       image: "Ingredientes para churros caseros sobre la encimera"
+                       image: "../assets/images/steps/churros-step-1.jpg"
                    },
                    {
                        title: "Prepara la masa",
                        text: "Mezcla el agua, la mantequilla, el azúcar y la sal en un cazo mediano. Calienta hasta que la mezcla hierva y la mantequilla se derrita por completo. Baja el fuego y añade toda la harina de una vez. Remueve enérgicamente con una cuchara de madera durante aproximadamente 1 minuto, hasta que la masa forme una bola lisa y se despegue de las paredes del cazo.",
-                       image: "Masa choux formando una bola en un cazo"
+                       image: "../assets/images/steps/churros-step-2.jpg"
                    },
                    {
                        title: "Añade los huevos y la vainilla",
                        text: "Pasa la masa a un bol y déjala enfriar durante unos 5 minutos. Añade el extracto de vainilla y después incorpora los huevos uno a uno, mezclando bien después de cada adición. Al principio la masa puede parecer separada, pero continúa mezclando hasta que quede suave, espesa y brillante.",
-                       image: "Huevos incorporándose a la masa choux"
+                       image: "../assets/images/steps/churros-step-3.jpg"
                    },
                    {
                        title: "Fríe los churros",
                        text: "Fríe los churros en aceite caliente hasta que estén dorados y crujientes. Escúrrelos bien antes de cubrirlos con azúcar y canela.",
-                       image: "Churros fritas"
+                       image: "../assets/images/steps/churros-step-4.jpg"
                    },
                    {
                        title: "Prepara la cobertura de azúcar y canela",
                        text: "Mientras se hornean los churros, mezcla el azúcar y la canela molida en un recipiente poco profundo. Cuando estén listos, sácalos del horno. Pincélalos ligeramente con mantequilla derretida mientras aún estén calientes y después rebózalos en la mezcla de azúcar y canela.",
-                       image: "Churros horneados cubiertos de azúcar y canela"
+                       image: "../assets/images/steps/churros-step-5.jpg"
                    },
                    {
                        title: "Prepara la salsa de chocolate y sirve",
                        text: "Para preparar la salsa opcional, calienta la nata en un cazo pequeño hasta que esté muy caliente y comience a hervir. Retírala del fuego y añade el chocolate picado, la canela y la sal. Deja reposar durante 1 minuto y después mezcla con unas varillas hasta obtener una salsa lisa y brillante. Sirve los churros calientes con la salsa de chocolate.",
-                       image: "Churros dorados servidos con salsa de chocolate"
+                       image: "../assets/images/steps/churros-step-6.jpg"
                    }
                ],
                 history: "Los churros tienen una larga historia en la cocina española. Su origen exacto es incierto, aunque una teoría popular los relaciona con los pastores españoles, que necesitaban un dulce sencillo que pudiera prepararse sin horno. Con el tiempo, los churros se convirtieron en una comida callejera y un desayuno muy popular.",
@@ -1455,32 +1455,32 @@ const recipeData = {
                    {
                        title: "Backblech und Zutaten vorbereiten",
                        text: "Heize den Backofen auf 200°C vor. Lege ein Backblech mit Backpapier aus. Wiege und messe alle Zutaten ab. Schneide die Butter in kleine Stücke und hacke die Schokolade fein, falls du die optionale Soße zubereiten möchtest.",
-                       image: "Zutaten für selbstgemachte Churros auf einer Küchenarbeitsfläche"
+                       image: "../assets/images/steps/churros-step-1.jpg"
                    },
                    {
                        title: "Den Teig zubereiten",
                        text: "Gib Wasser, Butter, Zucker und Salz in einen mittelgroßen Topf. Erhitze die Mischung, bis sie kocht und die Butter vollständig geschmolzen ist. Reduziere die Hitze und gib das gesamte Mehl auf einmal hinzu. Rühre etwa 1 Minute kräftig mit einem Holzlöffel, bis sich ein glatter Teigball bildet und vom Topfrand löst.",
-                       image: "Brandteig bildet eine Kugel im Topf"
+                       image: "../assets/images/steps/churros-step-2.jpg"
                    },
                    {
                        title: "Eier und Vanille hinzufügen",
                        text: "Gib den Teig in eine Rührschüssel und lasse ihn etwa 5 Minuten abkühlen. Füge den Vanilleextrakt hinzu und rühre anschließend die Eier einzeln unter. Vermische den Teig nach jeder Zugabe gründlich. Anfangs kann die Masse getrennt aussehen. Rühre weiter, bis sie glatt, dick und glänzend ist.",
-                       image: "Eier werden unter den Brandteig gerührt"
+                       image: "../assets/images/steps/churros-step-3.jpg"
                    },
                    {
                        title: "Die Churros frittieren",
                        text: "Frittiere die geformten Churros in heißem Öl, bis sie goldbraun und knusprig sind. Lass sie gut abtropfen, bevor du sie mit Zimt-Zucker bestreust.",
-                       image: "Frittiere die geformten Churros mit Unterstützung der Lehrkraft in heißem Öl, bis sie goldbraun und knusprig sind. Lass sie gut abtropfen, bevor du sie mit Zimt-Zucker bestreust."
+                       image: "../assets/images/steps/churros-step-4.jpg"
                    },
                    {
                        title: "Die Zimt-Zucker-Mischung vorbereiten",
                        text: "Vermische Zucker und gemahlenen Zimt in einer flachen Schüssel. Nimm die fertigen Churros. Bestreiche sie noch warm leicht mit geschmolzener Butter und wälze sie anschließend in der Zimt-Zucker-Mischung.",
-                       image: "Gebackene Churros werden mit Zimt und Zucker überzogen"
+                       image: "../assets/images/steps/churros-step-5.jpg"
                    },
                    {
                        title: "Die Schokoladensoße zubereiten und servieren",
                        text: "Für die optionale Soße erhitzt du die Sahne in einem kleinen Topf, bis sie sehr heiß ist und gerade zu kochen beginnt. Nimm sie vom Herd und gib die gehackte Schokolade, den Zimt und das Salz hinzu. Lasse alles 1 Minute stehen und verrühre es anschließend mit einem Schneebesen, bis eine glatte, glänzende Soße entsteht. Serviere die Churros warm mit der Schokoladensoße.",
-                       image: "Goldbraune Churros mit Schokoladensoße"
+                       image: "../assets/images/steps/churros-step-6.jpg"
                    }
                ],          
                 history: "Churros haben eine lange Geschichte in der spanischen Küche. Ihr genauer Ursprung ist ungewiss, aber eine verbreitete Theorie verbindet sie mit spanischen Hirten, die ein einfaches Gebäck benötigten, das ohne Backofen zubereitet werden konnte. Mit der Zeit wurden Churros zu einem beliebten Straßenessen und Frühstücksgebäck. Heute werden sie in ganz Spanien gegessen, besonders zusammen mit dickflüssiger heißer Schokolade.",
@@ -1529,32 +1529,32 @@ const recipeData = {
                    {
                        title: "Sagatavo cepamo plāti un sastāvdaļas",
                        text: "Uzkarsē cepeškrāsni līdz 200°C. Izklāj cepamo plāti ar cepamo papīru. Pirms gatavošanas nosver un nomēri visas sastāvdaļas. Sagriez sviestu mazos gabaliņos un smalki sakapā šokolādi, ja gatavosi arī mērci.",
-                       image: "Mājās gatavotu čurrosu sastāvdaļas uz virtuves darba virsmas"
+                       image: "../assets/images/steps/churros-step-1.jpg"
                    },
                    {
                        title: "Pagatavo mīklu",
                        text: "Vidēja lieluma katliņā sajauc ūdeni, sviestu, cukuru un sāli. Karsē, līdz maisījums sāk vārīties un sviests ir pilnībā izkusis. Samazini karstumu un uzreiz pievieno visus miltus. Enerģiski maisi ar koka karoti aptuveni 1 minūti, līdz izveidojas gluda mīklas bumba, kas atdalās no katliņa malām.",
-                       image: "Plaucētā mīkla veido bumbu katliņā"
+                       image: "../assets/images/steps/churros-step-2.jpg"
                    },
                    {
                        title: "Pievieno olas un vaniļu",
                        text: "Pārliec mīklu maisīšanas bļodā un ļauj tai atdzist aptuveni 5 minūtes. Pievieno vaniļas ekstraktu, pēc tam pa vienai iemaisi olas, rūpīgi samaisot pēc katras pievienošanas. Sākumā mīkla var izskatīties nevienmērīga, taču turpini maisīt, līdz tā kļūst gluda, bieza un spīdīga.",
-                       image: "Olu iemaisīšana plaucētajā mīklā"
+                       image: "../assets/images/steps/churros-step-3.jpg"
                    },
                    {
                        title: "Cepiet čurros eļļās",
                        text: "Cepiet izveidotos čurros karstā eļļā, līdz tie kļūst zeltaini un kraukšķīgi. Pirms pārkaisīšanas ar kanēļa cukuru ļaujiet liekajai eļļai notecēt.",
-                       image: "Cepiet izveidotos čurros karstā eļļā, līdz tie kļūst zeltaini un kraukšķīgi. Pirms pārkaisīšanas ar kanēļa cukuru ļaujiet liekajai eļļai notecēt."
+                       image: "../assets/images/steps/churros-step-4.jpg"
                    },
                    {
                        title: "Sagatavo cukura un kanēļa maisījumu",
                        text: "Kamēr čurrosi cepas, seklā bļodā sajauc cukuru ar maltu kanēli. Kad čurrosi ir gatavi, paņem tos. Kamēr tie vēl ir silti, viegli pārsmērē ar kausētu sviestu un pēc tam apviļā cukura un kanēļa maisījumā.",
-                       image: "Cepti čurrosi tiek pārklāti ar cukuru un kanēli"
+                       image: "../assets/images/steps/churros-step-5.jpg"
                    },
                    {
                        title: "Pagatavo šokolādes mērci un pasniedz",
                        text: "Lai pagatavotu mērci, nelielā katliņā uzkarsē saldo krējumu, līdz tas ir ļoti karsts un tikko sāk vārīties. Noņem no uguns un pievieno sakapāto šokolādi, kanēli un sāli. Ļauj pastāvēt 1 minūti, pēc tam samaisi ar putojamo slotiņu, līdz iegūsti viendabīgu, spīdīgu mērci. Pasniedz čurrosus siltus kopā ar šokolādes mērci.",
-                       image: "Zeltaini čurrosi ar šokolādes mērci"
+                       image: "../assets/images/steps/churros-step-6.jpg"
                    }
                ],
                 history: "Čurrosiem ir sena vēsture spāņu virtuvē. To precīza izcelsme nav zināma, taču viena no populārākajām teorijām tos saista ar spāņu ganiem, kuriem bija nepieciešams vienkāršs saldais ēdiens, ko var pagatavot bez cepeškrāsns. Laika gaitā čurrosi kļuva par iecienītu ielu ēdienu un brokastu našķi. Mūsdienās tos bauda visā Spānijā, īpaši kopā ar biezu karsto šokolādi.",
@@ -1716,11 +1716,13 @@ function renderRecipe(language = "en") {
 
         <article class="recipe-step">
 
-            <img
-                src="https://placehold.co/700x450/e8f3f9/185b82?text=Step+${index + 1}"
-                alt="${step.image}"
-                loading="lazy"
-            >
+               ${step.image ? `
+                 <img
+                   class="recipe-step-image"
+                   src="${step.image}"
+                   alt="${step.title}"
+                 >
+               ` : ""}
 
             <div>
 
