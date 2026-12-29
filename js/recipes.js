@@ -48,7 +48,6 @@ const recipeData = {
                               "900 ml of chicken stock",
                               "A generous pinch of saffron",
                               "1 bay leaf",
-                              "1 teaspoon of paprika",
                               "1 tablespoon of fresh thyme leaves",
                               "3 tablespoons of olive oil",
                               "Salt and black pepper",
@@ -64,39 +63,49 @@ const recipeData = {
                           image: "../assets/images/steps/paella-step-1.jpg"
                       },
                       {
-                          title: "Brown the chicken and chorizo",
-                          text: "Heat 1 tablespoon of olive oil in a wide, deep frying pan over medium heat. Add the chicken, season lightly with salt and pepper, and cook until golden on the outside and cooked through in the centre. Transfer to a plate. Add the chorizo and cook for 2–3 minutes until lightly browned. Remove it and keep it with the chicken.",
+                          title: "Brown the chorizo",
+                          text: "In a paella pan, large enameled cast-iron pan, or a large skillet, cook the chorizo in 2 tablespoons of olive oil until it’s lightly browned and some of the fat has rendered. Transfer the sausage to a plate.",
                           image: "../assets/images/steps/paella-step-2.jpg"
                       },
                       {
                           title: "Cook the vegetables",
-                          text: "Add another tablespoon of olive oil to the same pan. Add the onion and red pepper and cook for about 5 minutes, stirring occasionally, until softened. Add the garlic and cook for another minute. Stir in the tomato paste and paprika.",
+                          text: "Add the onion and bell pepper to the same pan and cook until softened, about 5 minutes. Add the garlic and cook 1 minute more. Last, stir in the tomato paste.",
                           image: "../assets/images/steps/paella-step-3.jpg"
                       },
                       {
-                          title: "Toast the rice",
-                          text: "Add the rice to the pan. Stir for approximately 2 minutes so that the grains become coated with the vegetable mixture and lightly toasted. Spread the rice evenly across the bottom of the pan.",
+                          title: "Add the rice",
+                          text: "Add the rice and cook until lightly toasted and coated with the vegetable mixture, about 2 minutes.",
                           image: "../assets/images/steps/paella-step-4.jpg"
                       },
                       {
-                          title: "Add the stock and saffron",
-                          text: "Warm the chicken stock and mix in the saffron. Pour the stock into the pan and add the bay leaf. Bring everything to a gentle boil. From this point, avoid stirring the rice so that it can cook evenly.",
+                          title: "Add the cooking liquid and seasoning",
+                          text: "Add the broth, saffron, bay leaf, salt and pepper to the pan. Bring it to a boil.",
                           image: "../assets/images/steps/paella-step-5.jpg"
                       },
                       {
-                          title: "Cook the rice",
-                          text: "Reduce the heat to low, cover the pan and simmer for approximately 15 minutes. Check the rice near the end of cooking. It should become tender while absorbing most of the liquid. If it is still firm and the pan is dry, add a little more hot stock.",
+                          title: "Simmer",
+                          text: "Cover with a lid and simmer over low heat until the rice is tender and most of the liquid is absorbed, about 15 minutes. Stir in the peas, browned chorizo, and thyme, then remove from the heat and keep warm while you cook the seafood.",
                           image: "../assets/images/steps/paella-step-6.jpg"
                       },
                       {
-                          title: "Add the chicken, chorizo and peas",
-                          text: "Return the cooked chicken and chorizo to the pan. Add the peas and thyme, spreading them evenly over the rice. Cover and cook for another 3–5 minutes, until everything is hot and the flavours have combined.",
+                          title: "Cook the shrimp",
+                          text: "In a separate skillet, heat 2 tablespoons of oil until shimmering. Add the shrimp, season with salt and pepper, and cook until pink and cooked through.",
                           image: "../assets/images/steps/paella-step-7.jpg"
                       },
                       {
-                          title: "Cook the shrimp and finish",
-                          text: "Heat the remaining tablespoon of olive oil in a separate frying pan. Season the shrimp lightly and cook until they turn pink, opaque and are cooked through. Arrange them over the paella. Remove the bay leaf, cover the paella and let it rest for 5 minutes. Serve with lemon wedges.",
+                          title: "Add to paella",
+                          text: "Add the shrimp to the paella and cover to keep warm.",
                           image: "../assets/images/steps/paella-step-8.jpg"
+                      },
+                      {
+                          title: "Cook the chicken",
+                          text: "Heat 1 tablespoon of olive oil in a wide, deep frying pan over medium heat. Add the chicken, season lightly with salt and pepper, and cook until the chicken turns golden on the outside and cooked through in the centre. Transfer to a plate.",
+                          image: "../assets/images/steps/paella-step-9.jpg"
+                      },
+                      {
+                          title: "Add chicken to paella",
+                          text: "Add the cooked chicken to paella and enjoy your meal",
+                          image: "../assets/images/steps/paella-step-10.jpg"
                       }
                   ],
                 history: "Paella originated in the region of Valencia, on Spain's eastern coast. It developed as a rural dish, prepared by farmers using rice and ingredients that were available locally. Traditional Valencian paella commonly includes rice, chicken, rabbit and beans. Seafood versions became popular in coastal areas. Today, paella is enjoyed throughout Spain and internationally.",
@@ -112,7 +121,7 @@ const recipeData = {
                       {
                           title: "Основные ингредиенты",
                           items: [
-                              "300 г риса для паэльи или короткозёрного риса",
+                              "300 г риса для паэльи или круглозёрного риса",
                               "250 г куриного филе без костей",
                               "150 г испанской колбасы чоризо",
                               "200 г крупных очищенных креветок",
@@ -129,9 +138,8 @@ const recipeData = {
                               "900 мл куриного бульона",
                               "Большая щепотка шафрана",
                               "1 лавровый лист",
-                              "1 чайная ложка паприки",
-                              "1 столовая ложка свежего тимьяна",
-                              "3 столовые ложки оливкового масла",
+                              "1 столовая ложка свежих листьев тимьяна",
+                              "5 столовых ложек оливкового масла",
                               "Соль и чёрный перец",
                               "Дольки лимона для подачи"
                           ]
@@ -141,43 +149,53 @@ const recipeData = {
                   steps: [
                       {
                           title: "Подготовьте ингредиенты",
-                          text: "Нарежьте курицу небольшими одинаковыми кусочками. Нарежьте чоризо кружочками. Мелко нарежьте лук, красный перец и чеснок. Отмерьте рис, горошек и бульон. Если креветки замороженные, заранее разморозьте их и обсушите.",
+                          text: "Нарежьте курицу небольшими кусочками одинакового размера. Нарежьте чоризо ломтиками. Мелко нарежьте лук, болгарский перец и чеснок. Отмерьте рис, горошек и бульон. Если используете замороженные креветки, заранее разморозьте их и обсушите.",
                           image: "../assets/images/steps/paella-step-1.jpg"
                       },
                       {
-                          title: "Обжарьте курицу и чоризо",
-                          text: "Разогрейте 1 столовую ложку оливкового масла в широкой глубокой сковороде на среднем огне. Добавьте курицу, слегка посолите и поперчите. Готовьте до золотистой корочки снаружи и полной готовности внутри. Переложите на тарелку. В той же сковороде обжарьте чоризо в течение 2–3 минут. Переложите к курице.",
+                          title: "Обжарьте чоризо",
+                          text: "В сковороде для паэльи, большой эмалированной чугунной сковороде или обычной большой сковороде разогрейте 2 столовые ложки оливкового масла. Обжарьте чоризо до лёгкой золотистой корочки, чтобы выделилась часть жира. Переложите колбасу на тарелку.",
                           image: "../assets/images/steps/paella-step-2.jpg"
                       },
                       {
                           title: "Приготовьте овощи",
-                          text: "Добавьте в сковороду ещё одну столовую ложку оливкового масла. Положите лук и красный перец. Готовьте около 5 минут, периодически помешивая, пока овощи не станут мягкими. Добавьте чеснок и готовьте ещё минуту. Затем вмешайте томатную пасту и паприку.",
+                          text: "Добавьте лук и болгарский перец в ту же сковороду и готовьте около 5 минут, пока они не станут мягкими. Добавьте чеснок и готовьте ещё 1 минуту. В конце вмешайте томатную пасту.",
                           image: "../assets/images/steps/paella-step-3.jpg"
                       },
                       {
-                          title: "Обжарьте рис",
-                          text: "Добавьте рис в сковороду. Перемешивайте примерно 2 минуты, чтобы зёрна покрылись овощной смесью и слегка поджарились. Равномерно распределите рис по дну сковороды.",
+                          title: "Добавьте рис",
+                          text: "Добавьте рис и готовьте около 2 минут, пока он слегка не поджарится и не покроется овощной смесью.",
                           image: "../assets/images/steps/paella-step-4.jpg"
                       },
                       {
-                          title: "Добавьте бульон и шафран",
-                          text: "Подогрейте куриный бульон и добавьте в него шафран. Влейте бульон в сковороду и положите лавровый лист. Доведите до лёгкого кипения. После этого старайтесь не перемешивать рис, чтобы он приготовился равномерно.",
+                          title: "Добавьте жидкость и приправы",
+                          text: "Добавьте в сковороду бульон, шафран, лавровый лист, соль и чёрный перец. Доведите до кипения.",
                           image: "../assets/images/steps/paella-step-5.jpg"
                       },
                       {
-                          title: "Приготовьте рис",
-                          text: "Уменьшите огонь до слабого, накройте сковороду крышкой и готовьте около 15 минут. Ближе к концу проверьте рис: он должен стать мягким и впитать большую часть жидкости. Если рис ещё твёрдый, а жидкость уже испарилась, добавьте немного горячего бульона.",
+                          title: "Тушите",
+                          text: "Накройте крышкой и готовьте на слабом огне около 15 минут, пока рис не станет мягким, а большая часть жидкости не впитается. Добавьте горошек, обжаренное чоризо и тимьян. Снимите с огня и держите в тепле, пока готовите креветки.",
                           image: "../assets/images/steps/paella-step-6.jpg"
                       },
                       {
-                          title: "Добавьте курицу, чоризо и горошек",
-                          text: "Верните курицу и чоризо в сковороду. Добавьте зелёный горошек и тимьян, равномерно распределив их по рису. Накройте крышкой и готовьте ещё 3–5 минут, чтобы все ингредиенты хорошо прогрелись.",
+                          title: "Приготовьте креветки",
+                          text: "В отдельной сковороде разогрейте 2 столовые ложки масла до появления лёгкого мерцания. Добавьте креветки, приправьте солью и перцем и готовьте, пока они не станут розовыми и полностью не приготовятся.",
                           image: "../assets/images/steps/paella-step-7.jpg"
                       },
                       {
-                          title: "Приготовьте креветки и завершите блюдо",
-                          text: "Разогрейте оставшуюся столовую ложку оливкового масла в отдельной сковороде. Слегка посолите креветки и готовьте, пока они не станут розовыми, непрозрачными и полностью готовыми. Разложите их поверх паэльи. Удалите лавровый лист, накройте блюдо и оставьте на 5 минут. Подавайте с дольками лимона.",
+                          title: "Добавьте креветки в паэлью",
+                          text: "Добавьте креветки в паэлью и накройте крышкой, чтобы сохранить тепло.",
                           image: "../assets/images/steps/paella-step-8.jpg"
+                      },
+                      {
+                          title: "Приготовьте курицу",
+                          text: "Разогрейте 1 столовую ложку оливкового масла в широкой глубокой сковороде на среднем огне. Добавьте курицу, слегка приправьте солью и перцем и готовьте, пока она не подрумянится снаружи и полностью не приготовится внутри. Переложите на тарелку.",
+                          image: "../assets/images/steps/paella-step-9.jpg"
+                      },
+                      {
+                          title: "Добавьте курицу в паэлью",
+                          text: "Добавьте приготовленную курицу в паэлью и наслаждайтесь блюдом!",
+                          image: "../assets/images/steps/paella-step-10.jpg"
                       }
                   ],
                 history: "Паэлья появилась в испанском регионе Валенсия, расположенном на восточном побережье страны. Изначально это было деревенское блюдо, которое готовили фермеры из риса и доступных местных продуктов. В традиционную валенсийскую паэлью часто добавляют курицу, кролика и фасоль. Морские варианты стали популярны в прибрежных районах.",
@@ -193,74 +211,83 @@ const recipeData = {
                    {
                        title: "Ingredientes principales",
                        items: [
-                           "300 g de arroz para paella o de grano corto",
+                           "300 g de arroz para paella o arroz de grano corto",
                            "250 g de pollo deshuesado",
                            "150 g de chorizo español",
                            "200 g de gambas grandes peladas",
                            "1 cebolla mediana",
                            "1 pimiento rojo pequeño",
                            "3 dientes de ajo",
-                           "1 cucharada de concentrado de tomate",
+                           "1 cucharada de tomate concentrado",
                            "75 g de guisantes"
                        ]
                    },
                    {
-                       title: "Condimentos y líquido",
+                       title: "Condimentos y líquidos",
                        items: [
                            "900 ml de caldo de pollo",
                            "Una pizca generosa de azafrán",
                            "1 hoja de laurel",
                            "1 cucharadita de pimentón",
-                           "1 cucharada de tomillo fresco",
-                           "3 cucharadas de aceite de oliva",
+                           "5 cucharadas de aceite de oliva",
                            "Sal y pimienta negra",
-                           "Rodajas de limón para servir"
+                           "Gajos de limón para servir"
                        ]
                    }
                ],
                
                steps: [
-                   {
-                       title: "Prepara los ingredientes",
-                       text: "Corta el pollo en trozos pequeños y uniformes. Corta el chorizo en rodajas. Pica finamente la cebolla, el pimiento y el ajo. Prepara el arroz, los guisantes y el caldo. Si las gambas están congeladas, descongélalas y sécalas antes de cocinarlas.",
-                       image: "../assets/images/steps/paella-step-1.jpg"
-                   },
-                   {
-                       title: "Dora el pollo y el chorizo",
-                       text: "Calienta una cucharada de aceite de oliva en una sartén ancha y profunda a fuego medio. Añade el pollo, salpimienta ligeramente y cocínalo hasta que esté dorado por fuera y completamente hecho por dentro. Retíralo a un plato. En la misma sartén, cocina el chorizo durante 2–3 minutos hasta que esté ligeramente dorado. Retíralo y resérvalo con el pollo.",
-                       image: "../assets/images/steps/paella-step-2.jpg"
-                   },
-                   {
-                       title: "Cocina las verduras",
-                       text: "Añade otra cucharada de aceite a la sartén. Incorpora la cebolla y el pimiento rojo. Cocínalos durante unos 5 minutos, removiendo de vez en cuando, hasta que estén blandos. Añade el ajo y cocina un minuto más. Incorpora el concentrado de tomate y el pimentón.",
-                       image: "../assets/images/steps/paella-step-3.jpg"
-                   },
-                   {
-                       title: "Tuesta el arroz",
-                       text: "Añade el arroz a la sartén. Remueve durante unos 2 minutos para que los granos se impregnen de la mezcla de verduras y se tuesten ligeramente. Distribuye el arroz de manera uniforme por el fondo de la sartén.",
-                       image: "../assets/images/steps/paella-step-4.jpg"
-                   },
-                   {
-                       title: "Añade el caldo y el azafrán",
-                       text: "Calienta el caldo de pollo y añade el azafrán. Vierte el caldo en la sartén e incorpora la hoja de laurel. Lleva la mezcla a un hervor suave. A partir de este momento, evita remover el arroz para que se cocine uniformemente.",
-                       image: "../assets/images/steps/paella-step-5.jpg"
-                   },
-                   {
-                       title: "Cocina el arroz",
-                       text: "Baja el fuego, tapa la sartén y cocina durante unos 15 minutos. Comprueba el arroz hacia el final: debe estar tierno y haber absorbido la mayor parte del líquido. Si todavía está duro y la sartén se ha quedado seca, añade un poco más de caldo caliente.",
-                       image: "../assets/images/steps/paella-step-6.jpg"
-                   },
-                   {
-                       title: "Incorpora el pollo, el chorizo y los guisantes",
-                       text: "Vuelve a poner el pollo y el chorizo en la sartén. Añade los guisantes y el tomillo, distribuyéndolos sobre el arroz. Tapa y cocina durante otros 3–5 minutos para que todos los ingredientes se calienten bien.",
-                       image: "../assets/images/steps/paella-step-7.jpg"
-                   },
-                   {
-                       title: "Cocina las gambas y termina el plato",
-                       text: "Calienta la última cucharada de aceite de oliva en otra sartén. Salpimienta ligeramente las gambas y cocínalas hasta que estén rosadas, opacas y completamente hechas. Colócalas encima de la paella. Retira la hoja de laurel, tapa y deja reposar durante 5 minutos. Sirve con rodajas de limón.",
-                       image: "../assets/images/steps/paella-step-8.jpg"
-                   }
-               ],
+                      {
+                          title: "Prepara los ingredientes",
+                          text: "Corta el pollo en trozos pequeños y de tamaño uniforme. Corta el chorizo en rodajas. Pica finamente la cebolla, el pimiento y el ajo. Mide el arroz, los guisantes y el caldo. Si utilizas gambas congeladas, descongélalas con antelación y sécalas bien.",
+                          image: "../assets/images/steps/paella-step-1.jpg"
+                      },
+                      {
+                          title: "Dora el chorizo",
+                          text: "En una paellera, una sartén grande de hierro fundido esmaltado o una sartén amplia, calienta 2 cucharadas de aceite de oliva. Cocina el chorizo hasta que esté ligeramente dorado y haya soltado parte de su grasa. Retíralo y colócalo en un plato.",
+                          image: "../assets/images/steps/paella-step-2.jpg"
+                      },
+                      {
+                          title: "Cocina las verduras",
+                          text: "Añade la cebolla y el pimiento a la misma sartén y cocínalos durante unos 5 minutos, hasta que estén tiernos. Añade el ajo y cocina 1 minuto más. Por último, incorpora el tomate concentrado.",
+                          image: "../assets/images/steps/paella-step-3.jpg"
+                      },
+                      {
+                          title: "Añade el arroz",
+                          text: "Añade el arroz y cocínalo durante unos 2 minutos, hasta que esté ligeramente tostado y cubierto con la mezcla de verduras.",
+                          image: "../assets/images/steps/paella-step-4.jpg"
+                      },
+                      {
+                          title: "Añade el líquido y los condimentos",
+                          text: "Añade el caldo, el azafrán, la hoja de laurel, la sal y la pimienta a la sartén. Lleva la mezcla a ebullición.",
+                          image: "../assets/images/steps/paella-step-5.jpg"
+                      },
+                      {
+                          title: "Cocina a fuego lento",
+                          text: "Tapa la sartén y cocina a fuego lento durante unos 15 minutos, hasta que el arroz esté tierno y haya absorbido la mayor parte del líquido. Incorpora los guisantes, el chorizo dorado y el tomillo. Retira del fuego y mantén la paella caliente mientras preparas las gambas.",
+                          image: "../assets/images/steps/paella-step-6.jpg"
+                      },
+                      {
+                          title: "Cocina las gambas",
+                          text: "En otra sartén, calienta 2 cucharadas de aceite hasta que esté bien caliente. Añade las gambas, salpimienta y cocínalas hasta que estén rosadas y completamente hechas.",
+                          image: "../assets/images/steps/paella-step-7.jpg"
+                      },
+                      {
+                          title: "Añade las gambas a la paella",
+                          text: "Añade las gambas a la paella y tapa para mantener el calor.",
+                          image: "../assets/images/steps/paella-step-8.jpg"
+                      },
+                      {
+                          title: "Cocina el pollo",
+                          text: "Calienta 1 cucharada de aceite de oliva en una sartén amplia y profunda a fuego medio. Añade el pollo, sazona ligeramente con sal y pimienta y cocínalo hasta que esté dorado por fuera y completamente hecho por dentro. Retíralo y colócalo en un plato.",
+                          image: "../assets/images/steps/paella-step-9.jpg"
+                      },
+                      {
+                          title: "Añade el pollo a la paella",
+                          text: "Añade el pollo ya cocinado a la paella y ¡disfruta de tu comida!",
+                          image: "../assets/images/steps/paella-step-10.jpg"
+                      }
+                  ],
                 history: "La paella nació en la región de Valencia, en la costa este de España. Originalmente era un plato rural preparado por agricultores con arroz e ingredientes disponibles en la zona. La paella valenciana tradicional suele incluir arroz, pollo, conejo y judías. Las versiones con mariscos se hicieron populares en las zonas costeras.",
                 fact: "El nombre paella procede de una palabra valenciana que significa la sartén ancha y poco profunda en la que se prepara tradicionalmente este plato."
             },
@@ -287,14 +314,13 @@ const recipeData = {
                        ]
                    },
                    {
-                       title: "Gewürze und Flüssigkeit",
+                       title: "Gewürze und Flüssigkeiten",
                        items: [
                            "900 ml Hühnerbrühe",
                            "Eine großzügige Prise Safran",
                            "1 Lorbeerblatt",
-                           "1 Teelöffel Paprikapulver",
-                           "1 Esslöffel frischer Thymian",
-                           "3 Esslöffel Olivenöl",
+                           "1 Esslöffel frische Thymianblätter",
+                           "5 Esslöffel Olivenöl",
                            "Salz und schwarzer Pfeffer",
                            "Zitronenspalten zum Servieren"
                        ]
@@ -302,47 +328,57 @@ const recipeData = {
                ],
                
                steps: [
-                   {
-                       title: "Die Zutaten vorbereiten",
-                       text: "Schneide das Hähnchenfleisch in kleine, gleichmäßige Stücke. Schneide die Chorizo in Scheiben. Hacke Zwiebel, Paprika und Knoblauch fein. Stelle Reis, Erbsen und Brühe bereit. Falls die Garnelen gefroren sind, taue sie vorher auf und tupfe sie trocken.",
-                       image: "../assets/images/steps/paella-step-1.jpg"
-                   },
-                   {
-                       title: "Hähnchen und Chorizo anbraten",
-                       text: "Erhitze einen Esslöffel Olivenöl in einer breiten, tiefen Pfanne bei mittlerer Hitze. Gib das Hähnchenfleisch hinzu, würze es leicht mit Salz und Pfeffer und brate es, bis es außen goldbraun und innen vollständig durchgegart ist. Nimm es aus der Pfanne. Brate die Chorizo in derselben Pfanne 2–3 Minuten leicht an. Nimm sie heraus und stelle sie zum Hähnchen.",
-                       image: "../assets/images/steps/paella-step-2.jpg"
-                   },
-                   {
-                       title: "Das Gemüse zubereiten",
-                       text: "Gib einen weiteren Esslöffel Olivenöl in die Pfanne. Füge Zwiebel und Paprika hinzu und brate sie etwa 5 Minuten, bis sie weich sind. Rühre gelegentlich um. Gib den Knoblauch dazu und brate alles eine weitere Minute. Rühre anschließend Tomatenmark und Paprikapulver ein.",
-                       image: "../assets/images/steps/paella-step-3.jpg"
-                   },
-                   {
-                       title: "Den Reis anrösten",
-                       text: "Gib den Reis in die Pfanne und rühre etwa 2 Minuten, damit die Körner mit der Gemüsemischung bedeckt werden und leicht angeröstet sind. Verteile den Reis gleichmäßig auf dem Pfannenboden.",
-                       image: "../assets/images/steps/paella-step-4.jpg"
-                   },
-                   {
-                       title: "Brühe und Safran hinzufügen",
-                       text: "Erwärme die Hühnerbrühe und gib den Safran dazu. Gieße die Brühe in die Pfanne und füge das Lorbeerblatt hinzu. Bringe alles zum leichten Kochen. Rühre den Reis ab diesem Zeitpunkt möglichst nicht mehr um, damit er gleichmäßig gart.",
-                       image: "../assets/images/steps/paella-step-5.jpg"
-                   },
-                   {
-                       title: "Den Reis garen",
-                       text: "Reduziere die Hitze, setze einen Deckel auf die Pfanne und lasse alles etwa 15 Minuten köcheln. Prüfe gegen Ende, ob der Reis weich ist und den größten Teil der Flüssigkeit aufgenommen hat. Falls er noch fest ist und die Pfanne trocken wird, gib etwas heiße Brühe hinzu.",
-                       image: "../assets/images/steps/paella-step-6.jpg"
-                   },
-                   {
-                       title: "Hähnchen, Chorizo und Erbsen hinzufügen",
-                       text: "Gib das gegarte Hähnchenfleisch und die Chorizo zurück in die Pfanne. Füge Erbsen und Thymian hinzu und verteile alles gleichmäßig auf dem Reis. Decke die Pfanne ab und gare alles weitere 3–5 Minuten.",
-                       image: "../assets/images/steps/paella-step-7.jpg"
-                   },
-                   {
-                       title: "Die Garnelen garen und das Gericht fertigstellen",
-                       text: "Erhitze den letzten Esslöffel Olivenöl in einer separaten Pfanne. Würze die Garnelen leicht und brate sie, bis sie rosa, undurchsichtig und vollständig gar sind. Verteile sie auf der Paella. Entferne das Lorbeerblatt, decke die Pfanne ab und lasse das Gericht 5 Minuten ruhen. Serviere es mit Zitronenspalten.",
-                       image: "../assets/images/steps/paella-step-8.jpg"
-                   }
-               ],
+                         {
+                             title: "Zutaten vorbereiten",
+                             text: "Das Hähnchen in kleine, gleich große Stücke schneiden. Die Chorizo in Scheiben schneiden. Zwiebel, Paprika und Knoblauch fein hacken. Reis, Erbsen und Brühe abmessen. Falls tiefgekühlte Garnelen verwendet werden, diese vorher auftauen und trocken tupfen.",
+                             image: "../assets/images/steps/paella-step-1.jpg"
+                         },
+                         {
+                             title: "Chorizo anbraten",
+                             text: "In einer Paellapfanne, einer großen emaillierten Gusseisenpfanne oder einer großen Bratpfanne 2 Esslöffel Olivenöl erhitzen. Die Chorizo darin leicht goldbraun anbraten, bis etwas Fett austritt. Anschließend auf einen Teller legen.",
+                             image: "../assets/images/steps/paella-step-2.jpg"
+                         },
+                         {
+                             title: "Das Gemüse garen",
+                             text: "Zwiebel und Paprika in dieselbe Pfanne geben und etwa 5 Minuten garen, bis sie weich sind. Den Knoblauch hinzufügen und eine weitere Minute garen. Zum Schluss das Tomatenmark einrühren.",
+                             image: "../assets/images/steps/paella-step-3.jpg"
+                         },
+                         {
+                             title: "Den Reis hinzufügen",
+                             text: "Den Reis hinzufügen und etwa 2 Minuten garen, bis er leicht angeröstet und mit der Gemüsemischung überzogen ist.",
+                             image: "../assets/images/steps/paella-step-4.jpg"
+                         },
+                         {
+                             title: "Flüssigkeit und Gewürze hinzufügen",
+                             text: "Brühe, Safran, Lorbeerblatt, Salz und Pfeffer in die Pfanne geben. Alles zum Kochen bringen.",
+                             image: "../assets/images/steps/paella-step-5.jpg"
+                         },
+                         {
+                             title: "Bei niedriger Hitze köcheln lassen",
+                             text: "Die Pfanne mit einem Deckel abdecken und bei niedriger Hitze etwa 15 Minuten köcheln lassen, bis der Reis weich ist und der größte Teil der Flüssigkeit aufgenommen wurde. Erbsen, angebratene Chorizo und Thymian unterrühren. Vom Herd nehmen und warm halten, während die Garnelen zubereitet werden.",
+                             image: "../assets/images/steps/paella-step-6.jpg"
+                         },
+                         {
+                             title: "Die Garnelen zubereiten",
+                             text: "In einer separaten Pfanne 2 Esslöffel Öl erhitzen, bis es heiß ist. Die Garnelen hinzufügen, mit Salz und Pfeffer würzen und garen, bis sie rosa und vollständig durchgegart sind.",
+                             image: "../assets/images/steps/paella-step-7.jpg"
+                         },
+                         {
+                             title: "Die Garnelen zur Paella geben",
+                             text: "Die Garnelen zur Paella geben und die Pfanne abdecken, damit alles warm bleibt.",
+                             image: "../assets/images/steps/paella-step-8.jpg"
+                         },
+                         {
+                             title: "Das Hähnchen zubereiten",
+                             text: "1 Esslöffel Olivenöl in einer breiten, tiefen Pfanne bei mittlerer Hitze erhitzen. Das Hähnchen hinzufügen, leicht mit Salz und Pfeffer würzen und anbraten, bis es außen goldbraun und innen vollständig durchgegart ist. Anschließend auf einen Teller legen.",
+                             image: "../assets/images/steps/paella-step-9.jpg"
+                         },
+                         {
+                             title: "Das Hähnchen zur Paella geben",
+                             text: "Das gegarte Hähnchen zur Paella geben und das Gericht genießen!",
+                             image: "../assets/images/steps/paella-step-10.jpg"
+                         }
+                     ],
                    history: "Die Paella stammt aus der Region Valencia an der Ostküste Spaniens. Ursprünglich war sie ein ländliches Gericht, das von Bauern mit Reis und regional verfügbaren Zutaten zubereitet wurde. Die traditionelle valencianische Paella enthält häufig Reis, Hähnchen, Kaninchen und Bohnen. Varianten mit Meeresfrüchten wurden in den Küstenregionen beliebt. Heute wird Paella in ganz Spanien und auch international gegessen.",
                
                    fact: "Der Name Paella stammt von einem valencianischen Wort für die breite, flache Pfanne, in der das Gericht traditionell zubereitet wird."
@@ -357,26 +393,25 @@ const recipeData = {
                    {
                        title: "Galvenās sastāvdaļas",
                        items: [
-                           "300 g paeljas vai īsgraudu rīsu",
+                           "300 g paeljas rīsu vai īsgraudu rīsu",
                            "250 g vistas gaļas bez kauliem",
                            "150 g spāņu čorizo desas",
                            "200 g lielu, nomizotu garneļu",
                            "1 vidējs sīpols",
-                           "1 neliela sarkanā paprika",
+                           "1 maza sarkanā paprika",
                            "3 ķiploka daiviņas",
                            "1 ēdamkarote tomātu pastas",
                            "75 g zaļo zirnīšu"
                        ]
                    },
                    {
-                       title: "Garšvielas un šķidrums",
+                       title: "Garšvielas un šķidrās sastāvdaļas",
                        items: [
                            "900 ml vistas buljona",
-                           "Liela šķipsniņa safrāna",
+                           "Dāsna šķipsniņa safrāna",
                            "1 lauru lapa",
-                           "1 tējkarote paprikas pulvera",
-                           "1 ēdamkarote svaiga timiāna",
-                           "3 ēdamkarotes olīveļļas",
+                           "1 ēdamkarote svaigu timiāna lapiņu",
+                           "5 ēdamkarotes olīveļļas",
                            "Sāls un melnie pipari",
                            "Citrona daiviņas pasniegšanai"
                        ]
@@ -384,47 +419,57 @@ const recipeData = {
                ],
                
                steps: [
-                   {
-                       title: "Sagatavo sastāvdaļas",
-                       text: "Sagriez vistas gaļu nelielos, vienāda izmēra gabaliņos. Sagriez čorizo desu šķēlītēs. Smalki sakapā sīpolu, papriku un ķiploku. Sagatavo rīsus, zirnīšus un buljonu. Ja garneles ir saldētas, iepriekš tās atkausē un nosusini.",
-                       image: "../assets/images/steps/paella-step-1.jpg"
-                   },
-                   {
-                       title: "Apcep vistu un čorizo",
-                       text: "Uzkarsē vienu ēdamkaroti olīveļļas platā, dziļā pannā uz vidējas uguns. Pievieno vistas gaļu, viegli pievieno sāli un piparus un cep, līdz tā ir zeltaina no ārpuses un pilnībā izcepusies vidū. Izņem vistu no pannas. Tajā pašā pannā 2–3 minūtes apcep čorizo, līdz tā viegli apbrūnē. Izņem to un noliec kopā ar vistu.",
-                       image: "../assets/images/steps/paella-step-2.jpg"
-                   },
-                   {
-                       title: "Pagatavo dārzeņus",
-                       text: "Pannā pievieno vēl vienu ēdamkaroti olīveļļas. Pievieno sīpolu un sarkano papriku. Cep apmēram 5 minūtes, ik pa laikam apmaisot, līdz dārzeņi kļūst mīksti. Pievieno ķiploku un cep vēl vienu minūti. Iemaisi tomātu pastu un paprikas pulveri.",
-                       image: "../assets/images/steps/paella-step-3.jpg"
-                   },
-                   {
-                       title: "Apcep rīsus",
-                       text: "Pievieno pannā rīsus. Maisi apmēram 2 minūtes, lai rīsu graudi pārklātos ar dārzeņu maisījumu un viegli apceptos. Vienmērīgi izlīdzini rīsus pa pannas dibenu.",
-                       image: "../assets/images/steps/paella-step-4.jpg"
-                   },
-                   {
-                       title: "Pievieno buljonu un safrānu",
-                       text: "Uzsildi vistas buljonu un pievieno tam safrānu. Ielej buljonu pannā un pievieno lauru lapu. Uzkarsē līdz vieglai vārīšanās temperatūrai. No šī brīža centies rīsus vairs nemaisīt, lai tie vienmērīgi pagatavotos.",
-                       image: "../assets/images/steps/paella-step-5.jpga"
-                   },
-                   {
-                       title: "Pagatavo rīsus",
-                       text: "Samazini uguni, uzliec pannai vāku un sautē apmēram 15 minūtes. Gatavošanas beigās pārbaudi rīsus: tiem jābūt mīkstiem un jāuzsūc lielākā daļa šķidruma. Ja rīsi vēl ir cieti un šķidrums ir iztvaikojis, pievieno nedaudz karsta buljona.",
-                       image: "../assets/images/steps/paella-step-6.jpg"
-                   },
-                   {
-                       title: "Pievieno vistu, čorizo un zirnīšus",
-                       text: "Ieliec pannā atpakaļ pagatavoto vistas gaļu un čorizo. Pievieno zaļos zirnīšus un timiānu, vienmērīgi izklājot tos pa rīsiem. Uzliec vāku un gatavo vēl 3–5 minūtes, lai visas sastāvdaļas labi uzsiltu.",
-                       image: "../assets/images/steps/paella-step-7.jpg"
-                   },
-                   {
-                       title: "Pagatavo garneles un pabeidz ēdienu",
-                       text: "Atsevišķā pannā uzkarsē atlikušo ēdamkaroti olīveļļas. Viegli pievieno garnelēm sāli un piparus un cep, līdz tās kļūst rozā, necaurspīdīgas un ir pilnībā gatavas. Izvieto garneles virs paeljas. Izņem lauru lapu, uzliec pannai vāku un ļauj ēdienam nostāvēties 5 minūtes. Pasniedz ar citrona daiviņām.",
-                       image: "../assets/images/steps/paella-step-8.jpg"
-                   }
-               ],
+                      {
+                          title: "Sagatavo sastāvdaļas",
+                          text: "Sagriez vistu mazos, vienāda izmēra gabaliņos. Sagriez čorizo šķēlītēs. Smalki sakapā sīpolu, papriku un ķiplokus. Nomēri rīsus, zirnīšus un buljonu. Ja izmanto saldētas garneles, iepriekš tās atkausē un nosusini.",
+                          image: "../assets/images/steps/paella-step-1.jpg"
+                      },
+                      {
+                          title: "Apcep čorizo",
+                          text: "Paeljas pannā, lielā emaljētā čuguna pannā vai lielā cepampannā uzkarsē 2 ēdamkarotes olīveļļas. Apcep čorizo, līdz tā kļūst viegli zeltaina un izdalās daļa tauku. Pārliec desu uz šķīvja.",
+                          image: "../assets/images/steps/paella-step-2.jpg"
+                      },
+                      {
+                          title: "Pagatavo dārzeņus",
+                          text: "Pievieno sīpolu un papriku tajā pašā pannā un cep apmēram 5 minūtes, līdz tie kļūst mīksti. Pievieno ķiplokus un cep vēl 1 minūti. Visbeidzot iemaisi tomātu pastu.",
+                          image: "../assets/images/steps/paella-step-3.jpg"
+                      },
+                      {
+                          title: "Pievieno rīsus",
+                          text: "Pievieno rīsus un cep apmēram 2 minūtes, līdz tie ir viegli apgrauzdēti un pārklāti ar dārzeņu maisījumu.",
+                          image: "../assets/images/steps/paella-step-4.jpg"
+                      },
+                      {
+                          title: "Pievieno šķidrumu un garšvielas",
+                          text: "Pievieno pannā buljonu, safrānu, lauru lapu, sāli un melnos piparus. Uzkarsē līdz vārīšanās temperatūrai.",
+                          image: "../assets/images/steps/paella-step-5.jpg"
+                      },
+                      {
+                          title: "Sautē uz lēnas uguns",
+                          text: "Uzliec pannai vāku un sautē uz lēnas uguns apmēram 15 minūtes, līdz rīsi kļūst mīksti un lielākā daļa šķidruma ir uzsūkusies. Iemaisi zirnīšus, apcepto čorizo un timiānu. Noņem pannu no uguns un turi siltumā, kamēr gatavo garneles.",
+                          image: "../assets/images/steps/paella-step-6.jpg"
+                      },
+                      {
+                          title: "Pagatavo garneles",
+                          text: "Atsevišķā pannā uzkarsē 2 ēdamkarotes eļļas, līdz tā ir karsta. Pievieno garneles, pieber sāli un piparus un cep, līdz tās kļūst rozā un ir pilnībā gatavas.",
+                          image: "../assets/images/steps/paella-step-7.jpg"
+                      },
+                      {
+                          title: "Pievieno garneles paeljai",
+                          text: "Pievieno garneles paeljai un uzliec pannai vāku, lai ēdiens saglabātos silts.",
+                          image: "../assets/images/steps/paella-step-8.jpg"
+                      },
+                      {
+                          title: "Pagatavo vistu",
+                          text: "Plašā, dziļā pannā uz vidējas uguns uzkarsē 1 ēdamkaroti olīveļļas. Pievieno vistu, viegli pieber sāli un piparus un cep, līdz tā no ārpuses kļūst zeltaina un iekšpusē ir pilnībā gatava. Pārliec uz šķīvja.",
+                          image: "../assets/images/steps/paella-step-9.jpg"
+                      },
+                      {
+                          title: "Pievieno vistu paeljai",
+                          text: "Pievieno pagatavoto vistu paeljai un izbaudi maltīti!",
+                          image: "../assets/images/steps/paella-step-10.jpg"
+                      }
+                  ],
                 history: "Paeljas izcelsme meklējama Valensijas reģionā Spānijas austrumu piekrastē. Sākotnēji tas bija lauku ēdiens, ko zemnieki gatavoja no rīsiem un vietēji pieejamām sastāvdaļām. Tradicionālajā Valensijas paeljā bieži izmanto rīsus, vistas gaļu, truša gaļu un pupiņas. Piekrastes reģionos kļuva populāras arī jūras velšu versijas. Mūsdienās paelju bauda visā Spānijā un arī citās pasaules valstīs.",
             
                 fact: "Nosaukums „paelja” cēlies no valensiešu valodas vārda, kas apzīmē plato, seklo pannu, kurā šo ēdienu tradicionāli gatavo."
